@@ -2,8 +2,14 @@
   "redirects": [
     {
       "source": "/feedback",
-      "destination": "/#feedback",
+      "destination": "/arena#feedback",
       "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/arena",
+      "destination": "/arena.html"
     }
   ],
   "headers": [
@@ -109,6 +115,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/capa/(img|icones|fontes)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
         }
       ]
     }

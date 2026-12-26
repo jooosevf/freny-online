@@ -1,7 +1,9 @@
 {
   "name": "Freny Arena 2D",
   "short_name": "Freny 2D",
-  "start_url": "/",
+  "id": "/",
+  "start_url": "/arena#jogar/2d",
+  "scope": "/",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#171021",
