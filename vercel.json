@@ -1,5 +1,7 @@
 {
   "redirects": [
+    { "source": "/arena", "has": [{ "type": "host", "value": "the-rise-of-freny.vercel.app" }], "destination": "https://freny-online.vercel.app/arena", "permanent": false },
+    { "source": "/arena.html", "has": [{ "type": "host", "value": "the-rise-of-freny.vercel.app" }], "destination": "https://freny-online.vercel.app/arena", "permanent": false },
     {
       "source": "/feedback",
       "destination": "/arena#feedback",
