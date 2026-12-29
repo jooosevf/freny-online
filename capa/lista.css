@@ -1,0 +1,34 @@
+/* The waiting list (/join, /lista): the valley of the cover, and one thing to do on it. */
+.lista { min-height: 100vh; min-height: 100svh; align-items: center; justify-content: flex-start; padding-top: 5rem; }
+.lista .vale::after { background: linear-gradient(0deg, var(--noite), rgba(10, 7, 12, 0) 30%), linear-gradient(90deg, rgba(10, 7, 12, .92), rgba(10, 7, 12, .72) 34%, rgba(10, 7, 12, 0) 66%); }
+.lista .abertura-texto { width: 100%; max-width: 35rem; }
+.lista h1 { font-size: clamp(3.4rem, 7vw, 6.2rem); }
+.idioma { position: absolute; z-index: 1; top: 1.2rem; right: var(--lado); text-shadow: 0 1px 4px #000; }
+#convite { margin-top: -.9rem; }
+.lista form { display: grid; gap: .9rem; }
+.lista label[hidden], .lista form[hidden], #convite[hidden], .feito[hidden], .erro[hidden] { display: none; }
+.lista label { display: grid; gap: .25rem; color: var(--titulo); }
+.lista label small { color: var(--cinza); font-size: 1.05rem; }
+.lista input { width: 100%; min-height: 3.3rem; padding: .5rem 1rem; border: 1px solid #8a7569; border-radius: 0; background: rgba(10, 7, 12, .82); color: var(--osso); font: inherit; }
+.lista input::placeholder { color: #9c8e82; }
+.lista input[aria-invalid=true] { border-color: #ff8a6a; }
+.lista .pote { position: absolute; left: -999rem; }
+.lista .pedra { justify-self: start; }
+.lista .pedra:disabled { filter: grayscale(.8); cursor: default; }
+.lista .abertura-texto .erro { margin: 0; color: #ffab91; font-size: 1.2rem; }
+.lista .abertura-texto .miudo { margin: 0; color: var(--cinza); font-size: 1.1rem; }
+.feito h2 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
+.trio { padding: clamp(3rem, 7vw, 6rem) var(--lado) 0; max-width: 100rem; margin: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
+.trio figure { margin: 0; }
+.trio img { width: 100%; }
+.trio figcaption { margin-top: .7rem; line-height: 1.4; }
+.dados-pessoais { padding: clamp(3rem, 7vw, 5.5rem) var(--lado); max-width: 52rem; margin: auto; display: grid; gap: .9rem; }
+.dados-pessoais h2 { font-size: 2.2rem; }
+@media (max-width: 62rem) and (orientation: portrait) {
+  .lista { justify-content: flex-end; padding-top: 46vw; }
+  .lista .vale img { height: 78vw; object-position: 60% 40%; }
+  .lista .vale::after { background: linear-gradient(180deg, rgba(10, 7, 12, .3), rgba(10, 7, 12, 0) 30vw, var(--noite) 76vw); }
+  .lista .abertura-texto { max-width: none; }
+}
+@media (max-width: 48rem) { .trio { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 34rem) { .lista .pedra { justify-self: stretch; } }

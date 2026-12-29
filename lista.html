@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rise of Freny: aviso da Steam</title>
+<meta name="description" content="A Arena baniu o Freny e fechou a porta. Deixe seu e-mail e a gente avisa quando a página na Steam abrir.">
+<meta name="theme-color" content="#0a070c">
+<link rel="canonical" href="https://freny-online.vercel.app/lista">
+<link rel="alternate" hreflang="en" href="https://freny-online.vercel.app/join">
+<link rel="alternate" hreflang="pt-BR" href="https://freny-online.vercel.app/lista">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Rise of Freny">
+<meta property="og:url" content="https://freny-online.vercel.app/lista">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="The Rise of Freny: aviso da Steam">
+<meta property="og:description" content="A Arena baniu o Freny e fechou a porta. Deixe seu e-mail e a gente avisa quando a página na Steam abrir.">
+<meta property="og:image" content="https://freny-online.vercel.app/capa/img/link.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="darkreader-lock">
+<link rel="icon" href="capa/icones/freny.ico">
+<link rel="preload" href="capa/fontes/GrenzeGotisch.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="capa/site.css">
+<link rel="stylesheet" href="capa/lista.css">
+</head>
+<body>
+<header class="abertura lista" id="inicio">
+  <a class="idioma" href="join" hreflang="en" lang="en">English</a>
+  <div class="vale">
+    <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa/img/vale-noite-p.webp"><img src="capa/img/vale-noite.webp" width="1920" height="1080" fetchpriority="high" alt="Freny, de costas, no caminho de pedra que leva à torre do sino. Ao fundo, a taverna acesa e um planeta com anéis."></picture>
+  </div>
+  <div class="abertura-texto">
+    <h1>The Rise of Freny</h1>
+    <p>A Arena baniu o Freny e fechou a porta. Do lado de fora o sino parou e a noite não termina.</p>
+    <p id="convite">A página na Steam ainda não abriu. Deixe seu e-mail e a gente avisa quando abrir.</p>
+    <form id="form" novalidate>
+      <label>E-mail<input name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required placeholder="voce@exemplo.com" aria-describedby="erro"></label>
+      <label><span>Nome <small>(opcional)</small></span><input name="nome" autocomplete="given-name" maxlength="60"></label>
+      <div class="pote" aria-hidden="true"><label>Site<input name="site" tabindex="-1" autocomplete="off"></label></div>
+      <p class="erro" id="erro" role="alert" hidden></p>
+      <button class="pedra acesa">Quero ser avisado</button>
+      <p class="miudo" id="promessa">Um e-mail quando a página na Steam abrir e outro quando o jogo sair. Mais nada.</p>
+    </form>
+    <div class="feito" id="feito" tabindex="-1" hidden><h2>Você está na lista</h2><p>A gente escreve quando a página na Steam abrir. Se conhece alguém que gosta de lugar escuro, mande esta página.</p></div>
+    <div class="feito" id="saiu" tabindex="-1" hidden><h2>Você saiu da lista</h2><p>Se esse e-mail estava nela, foi apagado.</p></div>
+    <span id="e-email" hidden>Esse e-mail parece errado. Confira e tente de novo.</span><span id="e-espera" hidden>Muitas tentativas seguidas. Espere uns minutos.</span><span id="e-rede" hidden>Não deu para salvar. Confira a conexão e tente de novo.</span>
+  </div>
+</header>
+<main>
+<section class="trio" aria-label="O jogo">
+  <figure><img src="capa/img/velhabrasa.webp" width="1920" height="1080" loading="lazy" alt="Dragoa de olhos acesos, de cabeça baixa, numa câmara de pedra"><figcaption>Embaixo da serra dorme uma coisa velha. Ninguém obriga você a abrir a porta.</figcaption></figure>
+  <figure><img src="capa/img/taverna.webp" width="1920" height="1080" loading="lazy" alt="Freny diante da taverna de dois andares, com as janelas acesas"><figcaption>Uma taverna queimou com a música tocando. Dá para levantar de novo, um andar de cada vez.</figcaption></figure>
+  <figure><img src="capa/img/ciclope.webp" width="1920" height="1080" loading="lazy" alt="Freny golpeia insetos aos pés do Ciclope"><figcaption>A Arena continua aberta. Tem um Ciclope lá dentro.</figcaption></figure>
+</section>
+<section class="dados-pessoais">
+  <h2>O que acontece com o seu e-mail</h2>
+  <p>Guardamos o e-mail, o nome se você deu um, a data, o idioma desta página e o vídeo que trouxe você. Fica num banco de dados privado no Google Firebase, e só a equipe do jogo vê. A lista não é vendida nem repassada.</p>
+  <p>Ela serve para esses dois e-mails e é apagada depois que o jogo sair. Você pode sair quando quiser.</p>
+  <p><button class="pedra" id="sair" data-botao="Sair da lista">Sair da lista</button></p>
+</section>
+</main>
+<footer><p>The Rise of Freny</p></footer>
+<script src="capa/lista.js" defer></script>
+</body>
+</html>

@@ -10,6 +10,7 @@ export const LIMITS = {
   start: { uid: 20, ip: 60 },
   finish: { uid: 6, ip: 30 },
   claim: { uid: 6, ip: 30 },
+  lista: { ip: 20, windowMs: 10 * 60 * 1000 },   // phones of one carrier share an address
   feedback: { ip: 5, windowMs: 10 * 60 * 1000 },
 };
 const MINUTE = 60 * 1000;

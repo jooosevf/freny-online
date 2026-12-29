@@ -11,6 +11,13 @@ Build WebGL do jogo, publicada na Vercel como site estático.
 
 Para atualizar: gerar uma nova build WebGL, substituir `Build/` e dar push no `master`. O HTML da build não substitui `index.html` nem `arena.html`.
 
+## Lista de espera
+
+`/join` (inglês) e `/lista` (português) pedem o e-mail de quem quer ser avisado da página na Steam e do lançamento.
+`POST /api/lista` grava em `inscritos` no Firestore com a conta de serviço; as regras não deixam ninguém ler essa coleção.
+O total, os mais novos e a planilha ficam na aba "Lista de espera" do `admin.html`. A planilha nunca entra neste repositório.
+Para saber de qual vídeo a pessoa veio, use `/join?v=nome-do-video`.
+
 ## Devlog
 
 A aba Devlog (`#devlog`) lê o `devlog.json`. A cada atualização, adicione uma entrada no topo de `versoes`

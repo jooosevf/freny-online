@@ -12,6 +12,8 @@ const ROUTES = {
   '/api/run/finish': '../api/run/finish.js',
   '/api/achievements/claim': '../api/achievements/claim.js',
   '/api/feedback': '../api/feedback.js',
+  '/api/lista': '../api/lista.js',
+  '/api/admin/lista': '../api/admin/lista.js',
   '/api/admin/replay': '../api/admin/replay.js',
   '/api/admin/presentes': '../api/admin/presentes.js',
 };

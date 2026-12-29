@@ -42,6 +42,7 @@
   .legend span { margin-right: 14px; }
   textarea { width: 100%; box-sizing: border-box; background: var(--panel); color: var(--text); border: 1px solid #3a2d52; border-radius: 6px; padding: 8px; font: 12px/1.3 ui-monospace, monospace; resize: vertical; }
   summary { cursor: pointer; color: var(--accent); }
+  .total { margin: 12px 0; } .total b { font-size: 34px; color: var(--ok); margin-right: 4px; } .total span { color: var(--dim); margin-left: 10px; }
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
 </style>
 </head>
@@ -54,6 +55,7 @@
     <button data-tab="revisao" class="on">Revisão</button>
     <button data-tab="replay">Replay</button>
     <button data-tab="presentes">Presentes</button>
+    <button data-tab="lista">Lista de espera</button>
   </nav>
   <div id="msg" class="msg"></div>
 
@@ -108,6 +110,14 @@
     </div>
     <h2>Presentes enviados</h2>
     <div id="sent"></div>
+  </section>
+
+  <section id="tab-lista" hidden>
+    <p class="msg">Quem pediu para ser avisado em /join (inglês) ou /lista (português). São dados pessoais: use só para avisar da página na Steam e do lançamento, e não repasse o arquivo.</p>
+    <div class="total"><b id="lTotal">-</b> inscritos <span id="lWeek"></span></div>
+    <button id="lCsv" class="ok">Baixar todos (planilha)</button>
+    <h2>Os 100 mais novos</h2>
+    <div id="lRows"></div>
   </section>
 </main>
 <script type="module" src="/replay/visualizador.js"></script>
@@ -203,16 +213,17 @@
     say("Carregando...");
     api("list").then(function (d) { say(""); render(d); }).catch(function (e) { say("Erro: " + e.message); });
   }
-  document.getElementById("load").onclick = function () { load(); if (giftsLoaded) loadGifts(); };
+  document.getElementById("load").onclick = function () { load(); if (giftsLoaded) loadGifts(); if (listLoaded || location.hash === "#lista") loadList(); };
 
-  // ---- tabs: #revisao, #replay/<id>, #presentes ----
+  // ---- tabs: #revisao, #replay/<id>, #presentes, #lista ----
   function showTab(name) {
-    ["revisao", "replay", "presentes"].forEach(function (t) {
+    ["revisao", "replay", "presentes", "lista"].forEach(function (t) {
       document.getElementById("tab-" + t).hidden = t !== name;
       document.querySelector('nav button[data-tab="' + t + '"]').className = t === name ? "on" : "";
     });
     if (name !== "replay" && window.FrenyReplay) window.FrenyReplay.pause();
     if (name === "presentes" && !giftsLoaded) loadGifts();
+    if (name === "lista" && !listLoaded) loadList();
   }
   function route() {
     var h = decodeURIComponent(location.hash.slice(1));
@@ -220,7 +231,7 @@
       showTab("replay");
       var id = h.slice(7);
       if (id) whenViewer(function (v) { v.openId(id, tokenInput.value); });
-    } else showTab(h === "presentes" ? "presentes" : "revisao");
+    } else showTab(h === "presentes" || h === "lista" ? h : "revisao");
   }
   // the viewer is a module: it may load after this script
   function whenViewer(fn) { if (window.FrenyReplay) fn(window.FrenyReplay); else setTimeout(function () { whenViewer(fn); }, 50); }
@@ -230,7 +241,7 @@
   window.addEventListener("hashchange", route);
 
   // ---- Presentes ----
-  var giftsLoaded = false, looks = {}, chosen = null;
+  var listLoaded = false, giftsLoaded = false, looks = {}, chosen = null;
   function $(id) { return document.getElementById(id); }
   function loadGifts() {
     giftsLoaded = true;
@@ -293,6 +304,29 @@
       $("coins").value = 0; $("note").value = "";
       document.querySelectorAll("#looks input:checked").forEach(function (c) { c.checked = false; });
       loadGifts();
+    }).catch(function (e) { say("Erro: " + e.message); });
+  };
+
+  // ---- Lista de espera ----
+  function loadList() {
+    listLoaded = true;
+    api("lista").then(function (d) {
+      $("lTotal").textContent = d.total.toLocaleString("pt-BR");
+      $("lWeek").textContent = d.semana.toLocaleString("pt-BR") + " nos últimos 7 dias";
+      var out = $("lRows"); out.innerHTML = "";
+      if (!d.novos.length) { out.appendChild(el("p", "Ninguém ainda.", "msg")); return; }
+      out.appendChild(table(["Quando", "E-mail", "Nome", "Idioma", "Veio de", ""], d.novos.map(function (p) {
+        return [whenText(p.criadoEm), p.email, p.nome || "-", p.idioma, p.video || "-", btn("Apagar", "", function () {
+          if (!confirm("Tirar " + p.email + " da lista?")) return;
+          api("lista", { remove: p.id }).then(loadList).catch(function (e) { say("Erro: " + e.message); });
+        })];
+      })));
+    }).catch(function (e) { listLoaded = false; say("Erro: " + e.message); });
+  }
+  $("lCsv").onclick = function () {
+    api("lista", { csv: true }).then(function (d) {
+      var a = el("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + d.csv], { type: "text/csv" }));
+      a.download = "lista-de-espera.csv"; a.click(); URL.revokeObjectURL(a.href);
     }).catch(function (e) { say("Erro: " + e.message); });
   };
 

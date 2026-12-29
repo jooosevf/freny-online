@@ -102,6 +102,29 @@ export async function addDoc(collection, obj) {
   await call('POST', '/' + collection, { fields: toFields(obj) });
 }
 
+// writes the document only if there is none with this id yet; false when there was one
+export async function createDoc(collection, id, obj) {
+  const res = await fetch(`${BASE}/${collection}?documentId=${encodeURIComponent(id)}`, {
+    method: 'POST',
+    headers: { Authorization: 'Bearer ' + (await accessToken()), 'Content-Type': 'application/json' },
+    body: JSON.stringify({ fields: toFields(obj) }),
+  });
+  if (res.status === 409) return false;
+  if (!res.ok) throw new Error(`Firestore create ${collection} ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  return true;
+}
+
+// how many documents a collection has, or only those whose date `field` is `since` or later.
+// Firestore counts them itself: one read per thousand instead of one per document
+export async function countDocs(collection, field, since) {
+  const query = { from: [{ collectionId: collection }] };
+  if (since) query.where = { fieldFilter: { field: { fieldPath: field }, op: 'GREATER_THAN_OR_EQUAL', value: { timestampValue: since.toISOString() } } };
+  const rows = await call('POST', ':runAggregationQuery', {
+    structuredAggregationQuery: { structuredQuery: query, aggregations: [{ alias: 'n', count: {} }] },
+  });
+  return Number(rows?.[0]?.result?.aggregateFields?.n?.integerValue || 0);
+}
+
 export async function deleteDoc(path) {
   await call('DELETE', '/' + path);
 }
