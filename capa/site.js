@@ -4,11 +4,11 @@ const HORAS = ['amanhecer', 'dia', 'entardecer', 'noite', 'madrugada'], NOMES = 
 const vale = document.getElementById('vale'), relogio = document.getElementById('relogio'), nome = document.getElementById('hora-nome');
 addEventListener('load', async () => {
   const alta = matchMedia('(max-aspect-ratio: 1/1)'), noite = vale.querySelector('img');
-  const src = h => `capa/img/vale-${h}${alta.matches ? '-p' : ''}.webp`;
-  const fotos = HORAS.map(h => { const i = new Image(); i.alt = ''; i.src = src(h); i.style.opacity = 0; return i; });
+  const foto = (i, h) => { const f = s => `capa/img/vale-${h}${s}.webp`; i.sizes = '100vw'; i.srcset = alta.matches ? f('-p') : `${f('')} 1920w, ${f('-g')} 2560w`; i.src = f(alta.matches ? '-p' : ''); }; // the large one only where the screen has the pixels
+  const fotos = HORAS.map(h => { const i = new Image(); i.alt = ''; foto(i, h); i.style.opacity = 0; return i; });
   await Promise.all(fotos.map(i => i.decode().catch(() => {})));
   vale.append(...fotos);
-  alta.addEventListener('change', () => fotos.forEach((i, n) => { i.src = src(HORAS[n]); }));
+  alta.addEventListener('change', () => fotos.forEach((i, n) => foto(i, HORAS[n])));
   const mostra = () => {
     const v = +relogio.value, a = Math.floor(v);
     fotos.forEach((i, n) => { i.style.opacity = n === a ? 1 : n === a + 1 ? v - a : 0; });

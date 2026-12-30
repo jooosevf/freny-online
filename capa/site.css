@@ -32,7 +32,7 @@ button { font: inherit; color: inherit; }
 .abertura { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem 4rem; padding: 6rem var(--lado) clamp(2rem, 5vh, 3.5rem); overflow: hidden; isolation: isolate; }
 .vale, .vale img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .vale { z-index: -1; }
-.vale img { object-fit: cover; object-position: 55% 50%; }
+.vale img { object-fit: cover; object-position: 58% 50%; }
 .vale::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, var(--noite), rgba(10, 7, 12, .78) 16%, rgba(10, 7, 12, 0) 52%), radial-gradient(ellipse 60% 62% at 0 100%, rgba(10, 7, 12, .82), rgba(10, 7, 12, 0)); }
 .abertura-texto { max-width: 37rem; }
 h1 { font-size: clamp(3.6rem, 8.2vw, 7.6rem); line-height: .92; letter-spacing: -.01em; }
