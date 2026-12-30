@@ -2,6 +2,121 @@
   "_como_usar": "Uma entrada por atualização, a mais nova primeiro. data = AAAA-MM-DD e hora = HH:MM no horário de Brasília (hora em que subiu no site). Enquanto a versão ainda não subiu, use \"proxima\": true e deixe data e hora vazias. Cada mudança é {\"icone\", \"texto\"}; icone é o nome de um PNG da pasta devlog/ (ex.: espada, mago, golem, pocao, bau, tecla, freny). Prints opcionais: \"prints\": [{\"img\": \"devlog/prints/arquivo.jpg\", \"legenda\": \"...\"}] (JPG de até 1280 px).",
   "versoes": [
     {
+      "versao": "The Rise of Freny 0.2.0",
+      "data": "2026-12-30",
+      "hora": "08:03",
+      "titulo": "Um continente, o mar e uma ilha com vulcão",
+      "mudancas": [
+        {
+          "icone": "sol",
+          "texto": "O mundo virou um continente só, e os quatro primeiros capítulos se atravessam a pé, sem tela de carregamento. Uma bússola aponta o caminho. O jogo começa em inglês; o português está nas configurações.",
+          "en": "The world is now one continent, and you can walk through the first four chapters with no loading screen. A compass shows the way. The game starts in English; Portuguese is in the settings."
+        },
+        {
+          "icone": "bau",
+          "texto": "O mar abriu: três portos, um barco próprio e a Ilha do Borralho, com um vulcão que entra em erupção.",
+          "en": "The sea is open: three ports, a boat of your own and Smolder Island, where the volcano erupts."
+        },
+        {
+          "icone": "escudeiro",
+          "texto": "Contrate até três aliados e ande montado na Senhora, a mula sem cabeça.",
+          "en": "Hire up to three allies, and ride Lady, a headless mule."
+        },
+        {
+          "icone": "combate",
+          "texto": "Na campanha e na Arena, atacar gasta fôlego e magia gasta mana. Há menos inimigos fortes juntos, mas um golem sozinho já é perigoso.",
+          "en": "In the campaign and in the Arena, attacks cost stamina and magic costs mana. Strong enemies come in smaller numbers, but a single golem is a real threat."
+        },
+        {
+          "icone": "golem_vermelho",
+          "texto": "Cada chefe tem um corpo só dele. Eles emendam golpes, desviam e descansam: é a hora de bater. As criaturas também foram refeitas.",
+          "en": "Every chief has a body of their own. They chain blows, dodge and rest: that is when to strike. The creatures were remade too."
+        },
+        {
+          "icone": "ciclope",
+          "texto": "A Arena virou um coliseu com torcida, e o Freny se pendura nas torres.",
+          "en": "The Arena is now a coliseum with a crowd, and Freny can hang from its towers."
+        },
+        {
+          "icone": "arma",
+          "texto": "Os itens ficaram simples: um item, um número, seis metais. A página Criar junta todas as receitas, e a mochila leva materiais e tesouros.",
+          "en": "Items are simple now: one item, one number, six metals. One Crafting page gathers every recipe, and a backpack carries materials and treasures."
+        },
+        {
+          "icone": "espada",
+          "texto": "Uma arma em cada mão, nas teclas 1 e 2. Leve quantas couberem na maleta.",
+          "en": "A weapon in each hand, on keys 1 and 2. Carry as many as the case can hold."
+        },
+        {
+          "icone": "rede",
+          "texto": "Machado, picareta e vara são ferramentas de verdade. O peixe está onde a água borbulha, e a serraria faz tábuas.",
+          "en": "The axe, the pick and the rod are real tools. Fish where the water bubbles, and cut planks at the sawmill."
+        },
+        {
+          "icone": "chave",
+          "texto": "Dá para escalar, nadar em rios e lagos e aprender o pulo duplo. Cem chapas de lutador estão escondidas pelo mapa.",
+          "en": "Climb, swim in rivers and lakes, and learn the double jump. A hundred fighter plates are hidden across the map."
+        },
+        {
+          "icone": "conquista",
+          "texto": "Cinco regiões com diários de tarefas, contratos de caça e trilhas de tesouro sem dica nenhuma.",
+          "en": "Five regions with task diaries, hunting contracts and treasure trails with no hints at all."
+        },
+        {
+          "icone": "mago",
+          "texto": "Músicas e sons novos, menus novos, modo foto e jogo salvo sozinho.",
+          "en": "New music and sounds, new menus, a photo mode and autosave."
+        }
+      ],
+      "prints": [
+        {
+          "img": "devlog/prints/rise-020-vulcao.jpg",
+          "legenda": "A Ilha do Borralho, vista do barco do Freny",
+          "en": "Smolder Island, seen from Freny's boat"
+        },
+        {
+          "img": "devlog/prints/rise-020-ciclope.jpg",
+          "legenda": "O Ciclope no coliseu",
+          "en": "The Cyclops in the coliseum"
+        },
+        {
+          "img": "devlog/prints/rise-020-leiloeiro.jpg",
+          "legenda": "O Leiloeiro, um dos chefes refeitos",
+          "en": "The Auctioneer, one of the remade chiefs"
+        },
+        {
+          "img": "devlog/prints/rise-020-estrada.jpg",
+          "legenda": "A Estrada de Volta, uma das cidades refeitas",
+          "en": "The Road Back, one of the remade towns"
+        }
+      ],
+      "en": {
+        "titulo": "A continent, the sea and an island with a volcano"
+      },
+      "saiu": [
+        {
+          "icone": "tecla",
+          "texto": "Correr não gasta mais fôlego.",
+          "en": "Running no longer costs stamina."
+        },
+        {
+          "icone": "arma",
+          "texto": "A troca rápida entre quatro armas e a câmera vista de cima. A câmera isométrica agora gira.",
+          "en": "Quick swapping between four weapons, and the top-down camera. The isometric camera now turns."
+        },
+        {
+          "icone": "mago_supremo",
+          "texto": "As falas gravadas. Agora cada um faz um som com a emoção do que diz, e o texto conta o resto.",
+          "en": "Recorded speech. Now everyone makes a sound with the emotion of the line, and the text tells the rest."
+        },
+        {
+          "icone": "furia",
+          "texto": "As marcas coloridas no chão antes de cada golpe. O aviso está no corpo de quem ataca.",
+          "en": "The colored marks on the floor before each blow. The warning is in the body of whoever attacks."
+        }
+      ]
+    },
+    {
       "versao": "Site",
       "data": "2026-12-26",
       "hora": "16:20",

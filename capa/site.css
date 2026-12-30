@@ -57,7 +57,7 @@ input[type=range]::-moz-range-thumb { width: 26px; height: 32px; border: 0; bord
 .atos { padding: 0 var(--lado) clamp(4rem, 9vw, 7.5rem); max-width: 110rem; margin: auto; }
 .atos ol { list-style: none; margin: 2.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.4rem; }
 .atos li img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
-.atos li:nth-child(1) img { object-position: 36% 50%; } .atos li:nth-child(2) img { object-position: 82% 50%; } .atos li:nth-child(3) img { object-position: 46% 50%; } .atos li:nth-child(4) img { object-position: 26% 50%; } .atos li:nth-child(5) img { object-position: 52% 50%; }
+.atos li:nth-child(1) img { object-position: 20% 50%; } .atos li:nth-child(2) img { object-position: 38% 50%; } .atos li:nth-child(3) img { object-position: 24% 50%; } .atos li:nth-child(4) img { object-position: 64% 50%; } .atos li:nth-child(5) img { object-position: 44% 50%; }
 .atos h3 { margin: 1rem 0 .3rem; }
 .atos li p { color: var(--cinza); font-size: 1.15rem; line-height: 1.4; }
 
@@ -81,6 +81,15 @@ input[type=range]::-moz-range-thumb { width: 26px; height: 32px; border: 0; bord
 .armas li { flex: 1 0 6rem; text-align: center; color: var(--cinza); }
 .armas img { width: 5rem; height: 5rem; margin: 0 auto .2rem; }
 
+/* ---- the trailer: nothing of it is downloaded before a click */
+.trailer { padding: 0 var(--lado) clamp(4rem, 9vw, 7.5rem); max-width: 110rem; margin: auto; }
+.videos { margin-top: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+.videos figure { margin: 0; }
+.videos figure:only-child { grid-column: 1 / -1; width: 100%; max-width: 90rem; }
+.videos video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+.videos figcaption { margin-top: .6rem; color: var(--cinza); }
+@media (max-width: 62rem) { .videos { grid-template-columns: minmax(0, 1fr); } }
+
 /* ---- photos */
 .foto { display: block; width: 100%; padding: 0; border: 0; background: var(--pedra); cursor: zoom-in; overflow: hidden; }
 .foto img { width: 100%; transition: filter .2s; }
@@ -98,17 +107,26 @@ input[type=range]::-moz-range-thumb { width: 26px; height: 32px; border: 0; bord
 
 /* ---- download: the same framed stone as the menus of the game */
 .baixar { padding: 0 var(--lado) clamp(4rem, 9vw, 7rem); }
-.placa { position: relative; max-width: 58rem; margin: auto; padding: clamp(2.4rem, 6vw, 4.2rem) clamp(1.8rem, 6vw, 4.5rem); text-align: center; background: radial-gradient(ellipse at 50% 30%, transparent 40%, rgba(5, 3, 6, .6)), url(icones/ui_stone.webp) 0 0 / 256px; }
+.placa { position: relative; max-width: 66rem; margin: auto; padding: clamp(2.4rem, 6vw, 4.2rem) clamp(1.8rem, 6vw, 4.5rem); text-align: center; background: radial-gradient(ellipse at 50% 30%, transparent 40%, rgba(5, 3, 6, .6)), url(icones/ui_stone.webp) 0 0 / 256px; }
 .placa::before { content: ''; position: absolute; inset: 0; border: 28px solid transparent; border-image: url(icones/ui_frame.webp) 48 / 28px; pointer-events: none; }
 .cabeca { width: 8.5rem; margin: 0 auto .6rem; }
-.placa .pedra { position: relative; margin-top: 1.6rem; }
-.placa .dados { margin-top: .5rem; color: var(--cinza); }
-.placa dl { margin: 2.2rem 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2.5rem; text-align: left; }
-.placa dt { color: var(--titulo); } .placa dd { margin: 0; line-height: 1.35; }
-.aviso { margin-top: 2.2rem; padding-top: 1.6rem; border-top: 1px solid var(--linha); text-align: left; }
-.aviso p { margin-top: .4rem; }
-.placa details { margin-top: 1rem; text-align: left; color: var(--cinza); }
+.placa .guia { margin-inline: auto; }
+.versoes { position: relative; margin-top: 2.4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem; text-align: left; }
+.versao { display: flex; flex-direction: column; align-items: stretch; }
+.versao.minha { order: -1; }
+.versao .pedra { margin: .9rem 0 0; min-height: 4.2rem; font-size: 1.4rem; }
+.versao .dados { margin-top: .5rem; color: var(--cinza); text-align: center; }
+.versao p { margin-top: .9rem; line-height: 1.4; }
+.versao.intel #intel { color: var(--chama); }
+.placa details { position: relative; margin-top: 2rem; padding-top: 1.4rem; border-top: 1px solid var(--linha); text-align: left; }
+.placa details.soma { margin-top: 1.4rem; color: var(--cinza); }
 .placa summary { cursor: pointer; }
+.passos summary { font: 500 1.8rem/1.1 'Grenze Gotisch', Georgia, serif; color: var(--titulo); }
+.passos > div { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; gap: 2.5rem; align-items: start; margin-top: 1rem; }
+.passos ol { margin: 0; padding-left: 1.6rem; display: grid; gap: .55rem; line-height: 1.4; }
+.passos li::marker { color: var(--titulo); }
+.passos figure { margin: 0; color: var(--cinza); text-align: center; }
+.passos > p { margin-top: 1.4rem; }
 .placa code { font: 400 .95rem/1.5 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
 
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding: 1.6rem var(--lado) 2.2rem; border-top: 1px solid #2a232b; color: var(--cinza); }
@@ -122,6 +140,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5
   .grade { grid-template-columns: 1fr 1fr; }
   .grade .fim { grid-column: 1 / span 2; }
 }
+@media (max-width: 48rem) { .versoes, .passos > div { grid-template-columns: minmax(0, 1fr); } .passos figure img { margin: auto; } }
 @media (max-width: 62rem) and (orientation: portrait) {
   .abertura { flex-direction: column; align-items: stretch; justify-content: flex-end; gap: 1.6rem; padding-top: 104vw; }
   .hora { flex: none; }
@@ -133,7 +152,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5
 }
 @media (max-width: 34rem) {
   body { font-size: 1.2rem; }
-  .atos ol, .placa dl { grid-template-columns: minmax(0, 1fr); }
+  .atos ol { grid-template-columns: minmax(0, 1fr); }
   .acoes .pedra, .placa .pedra { width: 100%; }
   .armas { display: grid; grid-template-columns: repeat(3, 1fr); }
 }
@@ -154,3 +173,5 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5
 .escolha span { display: block; margin: 0 1.5rem; line-height: 1.35; }
 @media (max-width: 40rem) { .escolha { grid-template-columns: minmax(0, 1fr); } }
 @media (pointer: coarse) { .escolha a:last-child { order: -1; } } /* phones: the one that runs there comes first */
+/* one system only (Windows): its column stands in the middle of the plate */
+.versao:only-child { grid-column: 1 / -1; width: min(100%, 26rem); margin-inline: auto; }

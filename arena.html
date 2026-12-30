@@ -264,6 +264,8 @@
     .log time, .log .when { color: var(--muted); font-size: 15px; }
     .log .when { border: 1px solid var(--pink); color: var(--pink); border-radius: 10px; padding: 0 8px; font-size: 13px; }
     .log h3 { font-size: 18px; margin: 6px 0 10px; }
+    .log h4 { font-size: 15px; margin: 12px 0 6px; }
+    .log .swap { margin-left: auto; }
     .log ul { list-style: none; margin: 0; padding: 0; color: var(--muted); }
     .log li { display: flex; align-items: flex-start; gap: 10px; margin: 6px 0; }
     .log li .ic { flex: none; width: 30px; height: 30px; padding: 3px; border-radius: 6px; background: #3a2c55; border: 1px solid #4b3a6b; }
@@ -543,7 +545,7 @@
   <script>
     // footer version: the newest released entry of the devlog (skips "Site" entries and the next version)
     fetch("devlog.json").then(function (r) { return r.json(); }).then(function (d) {
-      var v = (d.versoes || []).filter(function (x) { return !x.proxima && /\d/.test(x.versao); })[0];
+      var v = (d.versoes || []).filter(function (x) { return !x.proxima && /^(Alpha|Beta|v)?\s*\d/.test(x.versao); })[0];
       if (v) document.getElementById("foot-ver").textContent = v.versao;
     }).catch(function () {});
   </script>
@@ -962,25 +964,40 @@
             head.appendChild(soon);
           }
           card.appendChild(head);
-          if (v.titulo) { var h = document.createElement("h3"); h.textContent = v.titulo; card.appendChild(h); }
-          var ul = document.createElement("ul");
-          // a change is "text" or { icone, texto }; icone names a PNG in devlog/
-          (v.mudancas || []).forEach(function (m) {
-            if (typeof m === "string") m = { texto: m };
-            var li = document.createElement("li");
-            var t = document.createElement("span"); t.textContent = m.texto;
-            li.append(sprite(m.icone || "moeda", "ic"), t);
-            ul.appendChild(li);
-          });
-          card.appendChild(ul);
+          // an entry with v.en is written in both languages: English first, a button brings the Portuguese
+          var both = [], say = function (el, pt, en) { both.push([el, pt, en || pt]); el.textContent = v.en ? en || pt : pt; return el; };
+          if (v.titulo) card.appendChild(say(document.createElement("h3"), v.titulo, v.en && v.en.titulo));
+          // a change is "text" or { icone, texto, en }; icone names a PNG in devlog/
+          var list = function (changes) {
+            var ul = document.createElement("ul");
+            changes.forEach(function (m) {
+              if (typeof m === "string") m = { texto: m };
+              var li = document.createElement("li");
+              li.append(sprite(m.icone || "moeda", "ic"), say(document.createElement("span"), m.texto, m.en));
+              ul.appendChild(li);
+            });
+            card.appendChild(ul);
+          };
+          if (v.saiu) card.appendChild(say(document.createElement("h4"), "Entrou", "New"));
+          list(v.mudancas || []);
+          if (v.saiu) { card.appendChild(say(document.createElement("h4"), "Saiu", "Gone")); list(v.saiu); }
+          if (v.en) {
+            var swap = document.createElement("button"), en = true; swap.type = "button"; swap.className = "swap"; swap.textContent = "Português";
+            swap.onclick = function () {
+              en = !en; card.lang = en ? "en" : "pt-BR"; swap.textContent = en ? "Português" : "English";
+              both.forEach(function (b) { if (b[0].tagName === "IMG") b[0].alt = en ? b[2] : b[1]; else b[0].textContent = en ? b[2] : b[1]; });
+            };
+            card.lang = "en"; head.appendChild(swap);
+          }
           // prints: [{ img, legenda }], each opens full size
           if (v.prints && v.prints.length) {
             var shots = document.createElement("div"); shots.className = "shots";
             v.prints.forEach(function (p) {
               var a = document.createElement("a"); a.href = p.img; a.target = "_blank"; a.rel = "noopener";
-              var img = document.createElement("img"); img.src = p.img; img.alt = p.legenda || ""; img.loading = "lazy";
+              var img = document.createElement("img"); img.src = p.img; img.loading = "lazy";
+              say(img, p.legenda || "", p.en); img.textContent = ""; img.alt = v.en ? p.en || p.legenda || "" : p.legenda || "";
               a.appendChild(img);
-              if (p.legenda) a.appendChild(document.createTextNode(p.legenda));
+              if (p.legenda) a.appendChild(say(document.createElement("span"), p.legenda, p.en));
               shots.appendChild(a);
             });
             card.appendChild(shots);

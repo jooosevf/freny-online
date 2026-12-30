@@ -1,5 +1,6 @@
 // The hour of the valley: five pictures from the same place, one laid over the other.
-const HORAS = ['amanhecer', 'dia', 'entardecer', 'noite', 'madrugada'];
+const EN = document.documentElement.lang === 'en'; // index.html is in English, pt.html in Portuguese
+const HORAS = ['amanhecer', 'dia', 'entardecer', 'noite', 'madrugada'], NOMES = EN ? ['dawn', 'day', 'dusk', 'night', 'small hours'] : HORAS;
 const vale = document.getElementById('vale'), relogio = document.getElementById('relogio'), nome = document.getElementById('hora-nome');
 addEventListener('load', async () => {
   const alta = matchMedia('(max-aspect-ratio: 1/1)'), noite = vale.querySelector('img');
@@ -11,7 +12,7 @@ addEventListener('load', async () => {
   const mostra = () => {
     const v = +relogio.value, a = Math.floor(v);
     fotos.forEach((i, n) => { i.style.opacity = n === a ? 1 : n === a + 1 ? v - a : 0; });
-    nome.textContent = HORAS[Math.round(v)]; relogio.setAttribute('aria-valuetext', nome.textContent);
+    nome.textContent = NOMES[Math.round(v)]; relogio.setAttribute('aria-valuetext', nome.textContent);
   };
   relogio.addEventListener('input', mostra); mostra(); noite.style.opacity = 1;
   relogio.addEventListener('keydown', e => { // the arrows go hour by hour
@@ -37,3 +38,13 @@ document.getElementById('depois').addEventListener('click', () => passa(1));
 document.getElementById('fechar').addEventListener('click', () => visor.close());
 visor.addEventListener('click', e => { if (e.target === visor || e.target.tagName === 'FIGURE') visor.close(); });
 visor.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') passa(-1); if (e.key === 'ArrowRight') passa(1); });
+
+// Download: on Windows the buttons are lit and say so.
+if (/Win/.test(navigator.platform)) {
+  document.querySelector('#windows .pedra').classList.add('acesa');
+  document.getElementById('baixe').textContent = EN ? 'Download for Windows' : 'Baixar para Windows';
+}
+
+// One trailer at a time.
+const videos = [...document.querySelectorAll('.videos video')];
+videos.forEach(v => v.addEventListener('play', () => videos.forEach(o => { if (o !== v) o.pause(); })));
