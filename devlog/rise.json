@@ -1,0 +1,215 @@
+{
+  "_how": "Devlog of The Rise of Freny (the 3D game); the 2D game has its own, devlog.json. Newest first. Each text has pt (texto, titulo, nome, legenda) and en. modelos: still pictures of the models of the game, transparent, in capa/modelos. proxima: true hides an entry until its release.",
+  "versoes": [
+    {
+      "versao": "0.3.0",
+      "data": "2026-12-30",
+      "hora": "21:49",
+      "titulo": "O mundo de um amigo, e chefes com algo a resolver",
+      "en": "A friend's world, and chiefs with something to work out",
+      "modelos": [
+        {
+          "img": "capa/modelos/freny.webp",
+          "nome": "Freny",
+          "en": "Freny"
+        },
+        {
+          "img": "capa/modelos/parteira.webp",
+          "nome": "A Parteira",
+          "en": "The Midwife"
+        },
+        {
+          "img": "capa/modelos/barqueiro.webp",
+          "nome": "O Barqueiro",
+          "en": "The Ferryman"
+        },
+        {
+          "img": "capa/modelos/moleira.webp",
+          "nome": "A Moleira",
+          "en": "The Miller"
+        }
+      ],
+      "mudancas": [
+        {
+          "texto": "No jogo instalado, dá para entrar no mundo de um amigo com um convite de doze letras e números, e lutar juntos nos primeiros lugares da campanha. Cada um tem os seus níveis, itens e moedas naquele mundo. É a primeira versão: ainda não há missões nem chefes lá.",
+          "en": "In the installed game you can join a friend's world with an invite of twelve letters and numbers, and fight together in the first places of the campaign. Everyone has their own levels, items and coins in that world. This is a first version: there are no quests or chiefs there yet."
+        },
+        {
+          "texto": "Três chefes têm algo a resolver na luta: a Parteira se cura por fios, o Barqueiro só apanha na luz e a Moleira tem uma crosta de pedra.",
+          "en": "Three chiefs now give you something to work out: the Midwife heals through threads, the Ferryman can only be hurt in the light, and the Miller wears a crust of stone."
+        },
+        {
+          "texto": "Rolar ficou mais fácil de acertar e, na hora certa, devolve parte do fôlego.",
+          "en": "Rolling is easier to time, and a well-timed roll gives back some stamina."
+        },
+        {
+          "texto": "Na campanha, com um coração só, outro volta depois de 30 segundos sem apanhar.",
+          "en": "In the campaign, when you are down to one heart, another comes back after 30 seconds without being hit."
+        },
+        {
+          "texto": "O jogo diz o nível de cada lugar e se o seu equipamento serve. As covas de dez rodadas ficaram mais justas.",
+          "en": "The game tells you the level of each place and whether your gear is good enough. The ten-round pits are fairer."
+        },
+        {
+          "texto": "Uma lápide marca o lugar onde o Freny caiu e guarda o que ele deixou.",
+          "en": "A tombstone marks the place where Freny fell and keeps what he left behind."
+        },
+        {
+          "texto": "O Freny corre mais solto, com ombros e braços no balanço, e depois de 2 segundos correndo guarda as armas.",
+          "en": "Freny runs more loosely, shoulders and arms swinging, and puts his weapons away after 2 seconds of running."
+        },
+        {
+          "texto": "O ferro agora é melhor que o bronze. Quem já tem save continua com a mesma força.",
+          "en": "Iron is now better than bronze. Existing saves keep the same strength."
+        },
+        {
+          "texto": "Os barcos ficaram mais lentos e sentem as ondas.",
+          "en": "Boats are slower and feel the waves."
+        },
+        {
+          "texto": "Quando o Freny cai para um chefe, a tela mostra quanto faltava.",
+          "en": "When Freny falls to a chief, the screen shows how close he came."
+        },
+        {
+          "texto": "Esc volta direto para o jogo, e o som para quando o jogo fica fora de foco.",
+          "en": "Esc goes straight back to the game, and the sound stops when the game loses focus."
+        }
+      ],
+      "saiu": [
+        {
+          "texto": "Pular não livra mais de todo golpe: braço, arma e bicho grande alcançam o Freny no ar.",
+          "en": "Jumping no longer clears every blow: arms, weapons and big creatures reach Freny in the air."
+        }
+      ]
+    },
+    {
+      "versao": "0.2.0",
+      "data": "2026-12-30",
+      "hora": "08:03",
+      "titulo": "Um continente, o mar e uma ilha com vulcão",
+      "en": "A continent, the sea and an island with a volcano",
+      "modelos": [
+        {
+          "img": "capa/modelos/ciclope.webp",
+          "nome": "O Ciclope",
+          "en": "The Cyclops"
+        },
+        {
+          "img": "capa/modelos/rescaldo.webp",
+          "nome": "Rescaldo",
+          "en": "The Emberwyrm"
+        },
+        {
+          "img": "capa/modelos/leiloeiro.webp",
+          "nome": "O Leiloeiro",
+          "en": "The Auctioneer"
+        },
+        {
+          "img": "capa/modelos/general.webp",
+          "nome": "O General",
+          "en": "The General"
+        },
+        {
+          "img": "capa/modelos/madre.webp",
+          "nome": "A Madre",
+          "en": "The Mother"
+        },
+        {
+          "img": "capa/modelos/noiva.webp",
+          "nome": "A Noiva",
+          "en": "The Bride"
+        }
+      ],
+      "mudancas": [
+        {
+          "texto": "O mundo virou um continente só, e os quatro primeiros capítulos se atravessam a pé, sem tela de carregamento. Uma bússola aponta o caminho. O jogo começa em inglês; o português está nas configurações.",
+          "en": "The world is now one continent, and you can walk through the first four chapters with no loading screen. A compass shows the way. The game starts in English; Portuguese is in the settings."
+        },
+        {
+          "texto": "O mar abriu: três portos, um barco próprio e a Ilha do Borralho, com um vulcão que entra em erupção.",
+          "en": "The sea is open: three ports, a boat of your own and Smolder Island, where the volcano erupts."
+        },
+        {
+          "texto": "Contrate até três aliados e ande montado na Senhora, a mula sem cabeça.",
+          "en": "Hire up to three allies, and ride Lady, a headless mule."
+        },
+        {
+          "texto": "Na campanha e na Arena, atacar gasta fôlego e magia gasta mana. Há menos inimigos fortes juntos, mas um golem sozinho já é perigoso.",
+          "en": "In the campaign and in the Arena, attacks cost stamina and magic costs mana. Strong enemies come in smaller numbers, but a single golem is a real threat."
+        },
+        {
+          "texto": "Cada chefe tem um corpo só dele. Eles emendam golpes, desviam e descansam: é a hora de bater. As criaturas também foram refeitas.",
+          "en": "Every chief has a body of their own. They chain blows, dodge and rest: that is when to strike. The creatures were remade too."
+        },
+        {
+          "texto": "A Arena virou um coliseu com torcida, e o Freny se pendura nas torres.",
+          "en": "The Arena is now a coliseum with a crowd, and Freny can hang from its towers."
+        },
+        {
+          "texto": "Os itens ficaram simples: um item, um número, seis metais. A página Criar junta todas as receitas, e a mochila leva materiais e tesouros.",
+          "en": "Items are simple now: one item, one number, six metals. One Crafting page gathers every recipe, and a backpack carries materials and treasures."
+        },
+        {
+          "texto": "Uma arma em cada mão, nas teclas 1 e 2. Leve quantas couberem na maleta.",
+          "en": "A weapon in each hand, on keys 1 and 2. Carry as many as the case can hold."
+        },
+        {
+          "texto": "Machado, picareta e vara são ferramentas de verdade. O peixe está onde a água borbulha, e a serraria faz tábuas.",
+          "en": "The axe, the pick and the rod are real tools. Fish where the water bubbles, and cut planks at the sawmill."
+        },
+        {
+          "texto": "Dá para escalar, nadar em rios e lagos e aprender o pulo duplo. Cem chapas de lutador estão escondidas pelo mapa.",
+          "en": "Climb, swim in rivers and lakes, and learn the double jump. A hundred fighter plates are hidden across the map."
+        },
+        {
+          "texto": "Cinco regiões com diários de tarefas, contratos de caça e trilhas de tesouro sem dica nenhuma.",
+          "en": "Five regions with task diaries, hunting contracts and treasure trails with no hints at all."
+        },
+        {
+          "texto": "Músicas e sons novos, menus novos, modo foto e jogo salvo sozinho.",
+          "en": "New music and sounds, new menus, a photo mode and autosave."
+        }
+      ],
+      "saiu": [
+        {
+          "texto": "Correr não gasta mais fôlego.",
+          "en": "Running no longer costs stamina."
+        },
+        {
+          "texto": "A troca rápida entre quatro armas e a câmera vista de cima. A câmera isométrica agora gira.",
+          "en": "Quick swapping between four weapons, and the top-down camera. The isometric camera now turns."
+        },
+        {
+          "texto": "As falas gravadas. Agora cada um faz um som com a emoção do que diz, e o texto conta o resto.",
+          "en": "Recorded speech. Now everyone makes a sound with the emotion of the line, and the text tells the rest."
+        },
+        {
+          "texto": "As marcas coloridas no chão antes de cada golpe. O aviso está no corpo de quem ataca.",
+          "en": "The colored marks on the floor before each blow. The warning is in the body of whoever attacks."
+        }
+      ],
+      "prints": [
+        {
+          "img": "devlog/prints/rise-020-vulcao.jpg",
+          "legenda": "A Ilha do Borralho, vista do barco do Freny",
+          "en": "Smolder Island, seen from Freny's boat"
+        },
+        {
+          "img": "devlog/prints/rise-020-ciclope.jpg",
+          "legenda": "O Ciclope no coliseu",
+          "en": "The Cyclops in the coliseum"
+        },
+        {
+          "img": "devlog/prints/rise-020-leiloeiro.jpg",
+          "legenda": "O Leiloeiro, um dos chefes refeitos",
+          "en": "The Auctioneer, one of the remade chiefs"
+        },
+        {
+          "img": "devlog/prints/rise-020-estrada.jpg",
+          "legenda": "A Estrada de Volta, uma das cidades refeitas",
+          "en": "The Road Back, one of the remade towns"
+        }
+      ]
+    }
+  ]
+}

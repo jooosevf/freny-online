@@ -28,7 +28,7 @@
 <meta name="darkreader-lock">
 <link rel="icon" href="capa/icones/freny.ico">
 <link rel="preload" href="capa/fontes/GrenzeGotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="capa/site.css">
+<link rel="stylesheet" href="capa/site.css?v=3">
 </head>
 <body>
 <a class="pular" href="#baixar">Ir para o download</a>
@@ -36,17 +36,15 @@
 <header class="abertura" id="inicio">
   <nav class="abas" aria-label="Páginas do site">
     <a href="pt" aria-current="page">The Rise of Freny</a>
-    <a href="arena#jogar">Jogar a Arena</a>
-    <a href="arena#conquistas">Conquistas</a>
-    <a href="arena#perfil">Perfil</a>
-    <a href="arena#bestiario">Bestiário</a>
-    <a href="arena#roadmap">Roadmap</a>
-    <a href="arena#devlog">Devlog</a>
-    <a href="arena#feedback">Feedback</a>
+    <a href="#trailer">Trailer</a>
+    <a href="#fotos">Fotos</a>
+    <a href="/devlog/pt">Devlog</a>
+    <a href="#baixar">Baixar</a>
+    <a class="outro" href="arena">Freny Arena 2D</a>
     <a class="lingua" href="./" hreflang="en" lang="en">English</a>
   </nav>
   <div class="vale" id="vale">
-    <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa/img/vale-noite-p.webp"><img src="capa/img/vale-noite.webp" srcset="capa/img/vale-noite.webp 1920w, capa/img/vale-noite-g.webp 2560w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="Freny, de costas, no caminho de pedra que leva à torre do sino. Ao fundo, a taverna acesa e um planeta com anéis."></picture>
+    <picture><source media="(max-aspect-ratio: 1/1)" srcset="capa/img/vale-noite-p.webp?v=3"><img src="capa/img/vale-noite.webp?v=3" srcset="capa/img/vale-noite.webp?v=3 1920w, capa/img/vale-noite-g.webp?v=3 2560w" sizes="100vw" width="1920" height="1080" fetchpriority="high" alt="Freny, de costas, no caminho de pedra que leva à torre do sino. Ao fundo, a taverna acesa e um planeta com anéis."></picture>
   </div>
   <div class="abertura-texto">
     <h1>The Rise of Freny</h1>
@@ -77,7 +75,7 @@
   <h2 id="t-trailer">Trailer</h2>
   <p class="guia">Filmado dentro do jogo.</p>
   <div class="videos">
-    <figure><video controls playsinline preload="none" width="1920" height="1080" poster="capa/img/trailer.webp" src="capa/video/trailer.mp4" aria-label="Trailer do The Rise of Freny"></video></figure>
+    <figure><video controls playsinline preload="none" width="1920" height="1080" poster="capa/img/trailer.webp?v=3" src="capa/video/trailer.mp4" aria-label="Trailer do The Rise of Freny"></video></figure>
   </div>
 </section>
 
@@ -85,28 +83,28 @@
   <h2 id="t-atos">Vinte capítulos num continente só</h2>
   <p class="guia">Cada capítulo é um lugar com seu céu, seu povo e alguém esperando no fim. Entre um e outro há estrada, mato e gente que o Freny não procurava.</p>
   <ol>
-    <li><img src="capa/img/moinho-m.webp" width="800" height="450" loading="lazy" alt="Moinho parado sob um céu vermelho"><h3>Os nomes</h3><p>O Vale do Sino, A Vila sem Nome, O Brejo das Velas, O Moinho Parado</p></li>
-    <li><img src="capa/img/feira-m.webp" width="800" height="450" loading="lazy" alt="Lanternas coloridas na feira noturna"><h3>As contas</h3><p>A Alfândega, A Mina dos Devedores, O Hospício das Irmãs, A Feira Morta</p></li>
-    <li><img src="capa/img/mosteiro-m.webp" width="800" height="450" loading="lazy" alt="Monges no pátio nevado de um mosteiro, com um castelo ao fundo"><h3>O inverno</h3><p>A Serra Branca, O Mosteiro Surdo, O Lago de Vidro, A Torre do Farol</p></li>
-    <li><img src="capa/img/teatro-m.webp" width="800" height="450" loading="lazy" alt="Pátio de um teatro ao ar livre, com cortinas vermelhas sob um céu cor de vinho"><h3>A guerra</h3><p>O Campo dos Estandartes, A Cidade Cercada, O Esgoto, O Teatro</p></li>
-    <li><img src="capa/img/estrada-m.webp" width="800" height="450" loading="lazy" alt="Torre com sino sob um céu vermelho"><h3>A Casa</h3><p>A Estrada de Volta, A Casa das Contas, O Fundo da Arena, O Sino Grande</p></li>
+    <li><button class="foto" data-foto="moinho" data-legenda="O Moinho Parado"><img src="capa/img/moinho-m.webp?v=3" width="960" height="540" loading="lazy" alt="Moinho parado sob um céu vermelho"></button><h3>Os nomes</h3><p>O Vale do Sino, A Vila sem Nome, O Brejo das Velas, O Moinho Parado</p></li>
+    <li><button class="foto" data-foto="feira" data-legenda="A Feira Morta"><img src="capa/img/feira-m.webp?v=3" width="960" height="540" loading="lazy" alt="Lanternas coloridas na feira noturna"></button><h3>As contas</h3><p>A Alfândega, A Mina dos Devedores, O Hospício das Irmãs, A Feira Morta</p></li>
+    <li><button class="foto" data-foto="mosteiro" data-legenda="O Mosteiro Surdo"><img src="capa/img/mosteiro-m.webp?v=3" width="960" height="540" loading="lazy" alt="Monges no pátio nevado de um mosteiro, com um castelo ao fundo"></button><h3>O inverno</h3><p>A Serra Branca, O Mosteiro Surdo, O Lago de Vidro, A Torre do Farol</p></li>
+    <li><button class="foto" data-foto="teatro" data-legenda="O Teatro"><img src="capa/img/teatro-m.webp?v=3" width="960" height="540" loading="lazy" alt="Pátio de um teatro ao ar livre, com cortinas vermelhas sob um céu cor de vinho"></button><h3>A guerra</h3><p>O Campo dos Estandartes, A Cidade Cercada, O Esgoto, O Teatro</p></li>
+    <li><button class="foto" data-foto="estrada" data-legenda="A Estrada de Volta"><img src="capa/img/estrada-m.webp?v=3" width="960" height="540" loading="lazy" alt="Torre com sino sob um céu vermelho"></button><h3>A Casa</h3><p>A Estrada de Volta, A Casa das Contas, O Fundo da Arena, O Sino Grande</p></li>
   </ol>
 </section>
 
 <section class="cena esquerda">
-  <img src="capa/img/velhabrasa.webp" width="1920" height="1080" loading="lazy" alt="Dragoa de cabeça baixa e olhos acesos, com o Freny de espada e escudo diante dela">
+  <img src="capa/img/velhabrasa.webp?v=3" width="1920" height="1080" loading="lazy" alt="Dragoa de cabeça baixa e olhos acesos, com o Freny de espada e escudo diante dela">
   <div><h2>Embaixo da serra dorme a Velha Brasa</h2>
   <p>A Fornalha Funda é uma masmorra que ninguém obriga você a abrir. Tem armadilhas, ninhos e uma dragoa que já perdeu a paciência com visitas.</p></div>
 </section>
 
 <section class="cena esquerda">
-  <img src="capa/img/vulcao.webp" width="1920" height="1080" loading="lazy" alt="Freny e três companheiros num barco a vela, de noite, diante de um vulcão em erupção">
+  <img src="capa/img/vulcao.webp?v=3" width="1920" height="1080" loading="lazy" alt="Freny e três companheiros num barco a vela, de noite, diante de um vulcão em erupção">
   <div><h2>No meio do mar há um vulcão tampado</h2>
   <p>Três portos olham para ele e nenhum navio vai até lá. Construa o seu barco, junte três companheiros e veja o que o povo da Ilha do Borralho pregou embaixo da tampa.</p></div>
 </section>
 
 <section class="par">
-  <button class="foto" data-foto="taverna"><img src="capa/img/taverna.webp" width="1920" height="1080" loading="lazy" alt="Freny diante da taverna de dois andares, com as janelas acesas"></button>
+  <button class="foto" data-foto="taverna"><img src="capa/img/taverna.webp?v=3" width="1920" height="1080" loading="lazy" alt="Freny diante da taverna de dois andares, com as janelas acesas"></button>
   <div>
     <h2>Uma taverna queimou com a música tocando</h2>
     <p>O balcão ainda está de pé, por teimosia. Junte madeira, pedra e ferro e levante O Último Gole outra vez, um andar de cada vez. O povo lembra do que você faz por ele, e também do que não faz.</p>
@@ -121,7 +119,7 @@
 </section>
 
 <section class="par invertido">
-  <button class="foto" data-foto="maleta"><img src="capa/img/maleta.webp" width="1920" height="1080" loading="lazy" alt="Tela da maleta: Freny à esquerda e as armas encaixadas numa grade"></button>
+  <button class="foto" data-foto="maleta"><img src="capa/img/maleta.webp?v=3" width="1920" height="1080" loading="lazy" alt="Tela da maleta: Freny à esquerda e as armas encaixadas numa grade"></button>
   <div>
     <h2>Tudo o que ele tem cabe numa maleta</h2>
     <p>Cada coisa ocupa o espaço que ocuparia de verdade. Gire, encaixe, escolha o que fica. O que não couber fica no chão, e o chão não guarda nada para ninguém.</p>
@@ -129,7 +127,7 @@
 </section>
 
 <section class="cena direita arena" id="arena">
-  <img src="capa/img/lua.webp" width="1920" height="1080" loading="lazy" alt="Lua vermelha sobre a Arena e o Ciclope atrás do Freny">
+  <img src="capa/img/lua.webp?v=3" width="1920" height="1080" loading="lazy" alt="Lua vermelha sobre a Arena e o Ciclope atrás do Freny">
   <div><h2>A Arena continua aberta</h2>
   <p>Arquibancada cheia, hordas sem fim, um Ciclope e a Lua de Sangue. Quem sente falta entra pelo menu e luta até cair. Se cansar, o Freny luta sozinho e você só olha.</p></div>
 </section>
@@ -149,8 +147,8 @@
   <h2 id="t-jogar">Quer lutar agora? Jogue a Arena no navegador</h2>
   <p class="guia">Sem baixar nada. A campanha fica só no jogo instalado.</p>
   <div class="escolha">
-    <a href="https://freny-arena-3d.vercel.app/"><img src="capa/img/ciclope-m.webp" width="800" height="450" loading="lazy" alt="Freny diante do Ciclope, na Arena em 3D"><strong>Arena 3D</strong><span>No computador, com teclado e mouse. O progresso fica no seu navegador.</span></a>
-    <a href="arena#jogar/2d"><img class="px" src="capa/img/arena2d.webp" width="800" height="450" loading="lazy" alt="Freny na Arena em 2D"><strong>Arena 2D</strong><span>No computador ou no celular. Tem conta, conquistas e ranking.</span></a>
+    <a href="https://freny-arena-3d.vercel.app/"><img src="capa/img/arena-m.webp?v=3" srcset="capa/img/arena-m.webp?v=3 960w, capa/img/arena.webp?v=3 1920w" sizes="(max-width: 40rem) 92vw, 600px" width="960" height="540" loading="lazy" alt="Freny no meio da Arena, cercado por escudos, golens e insetos"><strong>A Arena</strong><span>O modo Arena do The Rise of Freny. No computador, com teclado e mouse. O progresso fica no seu navegador.</span></a>
+    <a href="arena"><img class="px" src="capa/img/arena2d.webp?v=3" width="1280" height="720" loading="lazy" alt="Freny na Arena 2D, entre dois Ciclopes"><strong>Freny Arena 2D</strong><span>Outro jogo, o que veio primeiro, com página própria. No computador ou no celular, com conta, conquistas e ranking.</span></a>
   </div>
 </section>
 
@@ -158,28 +156,21 @@
   <h2>Fotos</h2>
   <p class="guia">Todas tiradas dentro do jogo. Clique para ver grande.</p>
   <div class="grade" id="grade">
-    <button class="foto larga" data-foto="ciclope" data-legenda="O Ciclope, na Arena"><img src="capa/img/ciclope.webp" width="1920" height="1080" loading="lazy" alt="Freny golpeia insetos aos pés do Ciclope"></button>
-    <button class="foto" data-foto="dragoa" data-legenda="A Velha Brasa, na Fornalha Funda"><img src="capa/img/dragoa-m.webp" width="800" height="450" loading="lazy" alt="Dragoa com brasa na garganta, num salão de pedra"></button>
-    <button class="foto" data-foto="vale-entardecer" data-legenda="O Vale do Sino, ao entardecer"><img src="capa/img/vale-entardecer-m.webp" width="800" height="450" loading="lazy" alt="Vale no fim da tarde, sob um céu em brasa"></button>
-    <button class="foto" data-foto="farol" data-legenda="A Torre do Farol"><img src="capa/img/farol-m.webp" width="800" height="450" loading="lazy" alt="Farol na chuva"></button>
-    <button class="foto" data-foto="vila" data-legenda="A Vila sem Nome"><img src="capa/img/vila-m.webp" width="800" height="450" loading="lazy" alt="Vila alagada na chuva, com a torre ao lado"></button>
-    <button class="foto larga fim" data-foto="horda" data-legenda="Lua de Sangue"><img src="capa/img/horda.webp" width="1920" height="1080" loading="lazy" alt="Freny cercado sob a lua vermelha"></button>
-    <button class="foto" data-foto="mar" data-legenda="O mar grosso, a quatro remos"><img src="capa/img/mar-m.webp" width="800" height="450" loading="lazy" alt="Barco a vela no mar, ao entardecer, com o vulcão ao fundo"></button>
-    <button class="foto" data-foto="borralho" data-legenda="A Ilha do Borralho"><img src="capa/img/borralho-m.webp" width="800" height="450" loading="lazy" alt="Dragão voando sobre um vulcão em erupção"></button>
-    <button class="foto" data-foto="leiloeiro" data-legenda="O Leiloeiro"><img src="capa/img/leiloeiro-m.webp" width="800" height="450" loading="lazy" alt="Chefe de cartola e casaco vermelho, com um martelo enorme, diante de Freny"></button>
-    <button class="foto" data-foto="moleira" data-legenda="A Moleira"><img src="capa/img/moleira-m.webp" width="800" height="450" loading="lazy" alt="Chefe com rosto de estopa e uma pedra de moinho na mão, diante de Freny"></button>
-    <button class="foto" data-foto="barqueiro" data-legenda="O Barqueiro"><img src="capa/img/barqueiro-m.webp" width="800" height="450" loading="lazy" alt="Chefe encapuzado de pé num barco ergue o remo contra Freny"></button>
-    <button class="foto" data-foto="cais" data-legenda="O Cais dos Náufragos"><img src="capa/img/cais-m.webp" width="800" height="450" loading="lazy" alt="Fogueira diante de uma vila murada, com o vulcão soltando lava atrás"></button>
-    <button class="foto" data-foto="moinho" data-legenda="O Moinho Parado"><img src="capa/img/moinho-m.webp" width="800" height="450" loading="lazy" alt="Moinho sob um céu vermelho"></button>
-    <button class="foto" data-foto="feira" data-legenda="A Feira Morta"><img src="capa/img/feira-m.webp" width="800" height="450" loading="lazy" alt="Feira noturna com lanternas"></button>
-    <button class="foto" data-foto="brejo" data-legenda="O Brejo das Velas"><img src="capa/img/brejo-m.webp" width="800" height="450" loading="lazy" alt="Cabanas no brejo verde"></button>
-    <button class="foto" data-foto="lago" data-legenda="O Lago de Vidro"><img src="capa/img/lago-m.webp" width="800" height="450" loading="lazy" alt="Vila na neve com fogueira"></button>
-    <button class="foto" data-foto="mosteiro" data-legenda="O Mosteiro Surdo"><img src="capa/img/mosteiro-m.webp" width="800" height="450" loading="lazy" alt="Monges no pátio nevado do mosteiro"></button>
-    <button class="foto" data-foto="teatro" data-legenda="O Teatro"><img src="capa/img/teatro-m.webp" width="800" height="450" loading="lazy" alt="Cortinas vermelhas ao redor de um pátio"></button>
-    <button class="foto" data-foto="estrada" data-legenda="A Estrada de Volta"><img src="capa/img/estrada-m.webp" width="800" height="450" loading="lazy" alt="Torre com sino sob um céu vermelho"></button>
-    <button class="foto" data-foto="contas" data-legenda="A Casa das Contas"><img src="capa/img/contas-m.webp" width="800" height="450" loading="lazy" alt="Muros feitos de estantes de livros"></button>
-    <button class="foto" data-foto="serra" data-legenda="A Serra Branca"><img src="capa/img/serra-m.webp" width="800" height="450" loading="lazy" alt="Vila de casas de pedra na neve"></button>
-    <button class="foto" data-foto="cidade" data-legenda="A Cidade Cercada"><img src="capa/img/cidade-m.webp" width="800" height="450" loading="lazy" alt="Praça murada com uma fogueira, à noite"></button>
+    <button class="foto larga" data-foto="ciclope" data-legenda="O Ciclope, na Arena"><img src="capa/img/ciclope.webp?v=3" width="1920" height="1080" loading="lazy" alt="O Ciclope enorme na Arena, o Freny ao fundo, sob a lua cheia"></button>
+    <button class="foto" data-foto="vale-entardecer" data-legenda="O Vale do Sino, ao entardecer"><img src="capa/img/vale-entardecer-m.webp?v=3" width="960" height="540" loading="lazy" alt="Vale no fim da tarde, sob um céu em brasa"></button>
+    <button class="foto" data-foto="farol" data-legenda="A Torre do Farol"><img src="capa/img/farol-m.webp?v=3" width="960" height="540" loading="lazy" alt="Farol na chuva"></button>
+    <button class="foto" data-foto="vila" data-legenda="A Vila sem Nome"><img src="capa/img/vila-m.webp?v=3" width="960" height="540" loading="lazy" alt="Vila alagada na chuva, com a torre ao lado"></button>
+    <button class="foto larga fim" data-foto="horda" data-legenda="Lua de Sangue"><img src="capa/img/horda.webp?v=3" width="1920" height="1080" loading="lazy" alt="Freny cercado sob a lua vermelha"></button>
+    <button class="foto" data-foto="borralho" data-legenda="A Ilha do Borralho"><img src="capa/img/borralho-m.webp?v=3" width="960" height="540" loading="lazy" alt="Dragão voando sobre um vulcão em erupção"></button>
+    <button class="foto" data-foto="leiloeiro" data-legenda="O Leiloeiro"><img src="capa/img/leiloeiro-m.webp?v=3" width="960" height="540" loading="lazy" alt="Chefe de cartola e casaco vermelho, com um martelo enorme, diante de Freny"></button>
+    <button class="foto" data-foto="moleira" data-legenda="A Moleira"><img src="capa/img/moleira-m.webp?v=3" width="960" height="540" loading="lazy" alt="Chefe com rosto de estopa e uma pedra de moinho na mão, diante de Freny"></button>
+    <button class="foto" data-foto="barqueiro" data-legenda="O Barqueiro"><img src="capa/img/barqueiro-m.webp?v=3" width="960" height="540" loading="lazy" alt="Chefe encapuzado de pé num barco ergue o remo contra Freny"></button>
+    <button class="foto" data-foto="cais" data-legenda="O Cais dos Náufragos"><img src="capa/img/cais-m.webp?v=3" width="960" height="540" loading="lazy" alt="Fogueira diante de uma vila murada, com o vulcão soltando lava atrás"></button>
+    <button class="foto" data-foto="brejo" data-legenda="O Brejo das Velas"><img src="capa/img/brejo-m.webp?v=3" width="960" height="540" loading="lazy" alt="Cabanas no brejo verde"></button>
+    <button class="foto" data-foto="lago" data-legenda="O Lago de Vidro"><img src="capa/img/lago-m.webp?v=3" width="960" height="540" loading="lazy" alt="Vila na neve com fogueira"></button>
+    <button class="foto" data-foto="contas" data-legenda="A Casa das Contas"><img src="capa/img/contas-m.webp?v=3" width="960" height="540" loading="lazy" alt="Muros feitos de estantes de livros"></button>
+    <button class="foto" data-foto="serra" data-legenda="A Serra Branca"><img src="capa/img/serra-m.webp?v=3" width="960" height="540" loading="lazy" alt="Vila de casas de pedra na neve"></button>
+    <button class="foto" data-foto="cidade" data-legenda="A Cidade Cercada"><img src="capa/img/cidade-m.webp?v=3" width="960" height="540" loading="lazy" alt="Praça murada com uma fogueira, à noite"></button>
   </div>
 </section>
 
@@ -192,8 +183,8 @@
       <section class="versao" id="windows">
         <h3>Windows</h3>
         <!-- windows:inicio (escrito por tools/instalador.mjs) -->
-        <a class="pedra" href="https://github.com/jooosevf/freny-online/releases/download/instalador-0.2.0/Instalar-The-Rise-of-Freny.exe">Baixar para Windows</a>
-        <p class="dados">Versão 0.2.0, 34 MB</p>
+        <a class="pedra" href="https://github.com/jooosevf/freny-online/releases/download/instalador-0.3.0/Instalar-The-Rise-of-Freny.exe">Baixar para Windows</a>
+        <p class="dados">Versão 0.3.0, 34,1 MB</p>
         <!-- windows:fim -->
         <p>Windows 10 (versão 1809 ou mais nova) ou 11, de 64 bits.</p>
         <p><b>O Windows vai desconfiar.</b> O instalador não tem assinatura digital, então pode aparecer uma tela azul. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p>
@@ -201,7 +192,7 @@
     </div>
     <details class="soma"><summary>Conferir o arquivo (SHA-256)</summary>
       <!-- somas:inicio (escrito por tools/instalador.mjs) -->
-      <p>Windows <code>ef8f3cbaa431128466a2bdd73d18855c0639944e9bc97730e3b8f3c136fae296</code></p>
+      <p>Windows <code>26eeca64caf7f18fc24f035cea87fdcc53a2cd3183b08b7f7ec40661f8800023</code></p>
       <!-- somas:fim -->
     </details>
   </div>
@@ -211,7 +202,9 @@
 <footer>
   <p>The Rise of Freny</p>
   <p><a href="lista">Avise-me da Steam</a></p>
-  <p><a href="arena#jogar">Jogar a Arena online</a></p>
+  <p><a href="/devlog/pt">Devlog</a></p>
+  <p><a href="arena#feedback">Feedback</a></p>
+  <p><a href="arena">Freny Arena 2D</a></p>
 </footer>
 
 <dialog id="visor" aria-label="Foto do jogo">
@@ -220,6 +213,6 @@
   <button class="pedra" id="depois" aria-label="Próxima foto">›</button>
   <button class="pedra" id="fechar">Fechar</button>
 </dialog>
-<script src="capa/site.js" defer></script>
+<script src="capa/site.js?v=3" defer></script>
 </body>
 </html>

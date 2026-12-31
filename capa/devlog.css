@@ -1,0 +1,25 @@
+/* The devlog of The Rise of Freny: the version on the left, its models standing on a stone floor, then the words. */
+.topo { position: relative; padding: 8.5rem var(--lado) clamp(2rem, 5vw, 3.5rem); }
+.abas .casa { color: var(--osso); margin-right: auto; }
+.topo .abas a[aria-current] { margin-right: 0; }
+main { padding: 0 var(--lado) clamp(3rem, 7vw, 6rem); }
+.sem { padding: 0 var(--lado); }
+.edicao { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1.5rem 3rem; padding: clamp(2rem, 5vw, 3.5rem) 0; border-top: 1px solid var(--linha); }
+.edicao > header { color: var(--cinza); }
+.numero { font: 500 3.6rem/1 'Grenze Gotisch', Georgia, serif; color: var(--chama); }
+.edicao h2 { font-size: clamp(2.1rem, 3.6vw, 3rem); }
+.edicao h3 { margin-top: 2.4rem; }
+.edicao ul { margin: .9rem 0 0; padding-left: 1.2rem; display: grid; gap: .6rem; max-width: 44rem; }
+.edicao li::marker { color: var(--brasa); content: '\2020\00a0\00a0'; }
+.saiu { color: var(--cinza); }
+.modelos { margin-top: 1.8rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.modelos.quatro { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.modelos figure, .cenas figure { margin: 0; }
+.modelos figure { display: flex; flex-direction: column; justify-content: flex-end; padding: 1.4rem 1rem .9rem; background: radial-gradient(ellipse 46% 7% at 50% calc(100% - 4.1rem), rgba(0, 0, 0, .75), transparent), radial-gradient(ellipse 75% 60% at 50% 45%, #4a3038, #24182a 62%, #151018); }
+.modelos img { width: 100%; height: 19rem; object-fit: contain; object-position: 50% 100%; }
+.modelos figcaption { margin-top: .9rem; text-align: center; font: 500 1.45rem/1.1 'Grenze Gotisch', Georgia, serif; color: var(--titulo); }
+.cenas { margin-top: 2.4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem .8rem; }
+.cenas img { width: 100%; }
+.cenas figcaption { margin-top: .4rem; color: var(--cinza); font-size: 1.1rem; }
+@media (max-width: 62rem) { .edicao { grid-template-columns: minmax(0, 1fr); } .edicao > header { display: flex; align-items: baseline; gap: 1rem; } }
+@media (max-width: 34rem) { .topo { padding-top: 6.5rem; } .modelos, .modelos.quatro { grid-template-columns: 1fr 1fr; } .modelos img { height: 11rem; } .cenas { grid-template-columns: minmax(0, 1fr); } }

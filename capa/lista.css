@@ -18,11 +18,11 @@
 .lista .abertura-texto .erro { margin: 0; color: #ffab91; font-size: 1.2rem; }
 .lista .abertura-texto .miudo { margin: 0; color: var(--cinza); font-size: 1.1rem; }
 .feito h2 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
-.trio { padding: clamp(3rem, 7vw, 6rem) var(--lado) 0; max-width: 100rem; margin: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
+.trio { padding: clamp(3rem, 7vw, 6rem) var(--lado) 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
 .trio figure { margin: 0; }
 .trio img { width: 100%; }
 .trio figcaption { margin-top: .7rem; line-height: 1.4; }
-.dados-pessoais { padding: clamp(3rem, 7vw, 5.5rem) var(--lado); max-width: 52rem; margin: auto; display: grid; gap: .9rem; }
+.dados-pessoais { padding: clamp(3rem, 7vw, 5.5rem) max(clamp(1.25rem, 5vw, 5rem), (100% - 46rem) / 2); display: grid; gap: .9rem; }
 .dados-pessoais h2 { font-size: 2.2rem; }
 @media (max-width: 62rem) and (orientation: portrait) {
   .lista { justify-content: flex-end; padding-top: 46vw; }

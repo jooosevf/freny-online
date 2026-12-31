@@ -1,7 +1,27 @@
 {
   "redirects": [
-    { "source": "/arena", "has": [{ "type": "host", "value": "the-rise-of-freny.vercel.app" }], "destination": "https://freny-online.vercel.app/arena", "permanent": false },
-    { "source": "/arena.html", "has": [{ "type": "host", "value": "the-rise-of-freny.vercel.app" }], "destination": "https://freny-online.vercel.app/arena", "permanent": false },
+    {
+      "source": "/arena",
+      "has": [
+        {
+          "type": "host",
+          "value": "the-rise-of-freny.vercel.app"
+        }
+      ],
+      "destination": "https://freny-online.vercel.app/arena",
+      "permanent": false
+    },
+    {
+      "source": "/arena.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "the-rise-of-freny.vercel.app"
+        }
+      ],
+      "destination": "https://freny-online.vercel.app/arena",
+      "permanent": false
+    },
     {
       "source": "/feedback",
       "destination": "/arena#feedback",
@@ -124,6 +144,15 @@
       ]
     },
     {
+      "source": "/devlog/rise.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
       "source": "/Build/(.*)",
       "headers": [
         {
@@ -133,7 +162,7 @@
       ]
     },
     {
-      "source": "/capa/(img|icones|fontes|video)/(.*)",
+      "source": "/capa/(img|icones|fontes|video|modelos)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

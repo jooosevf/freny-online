@@ -20,15 +20,15 @@
   <meta name="color-scheme" content="dark">
   <!-- the site is already dark: keeps Dark Reader from recoloring the dark enemy sprites into white silhouettes -->
   <meta name="darkreader-lock">
-  <meta name="description" content="The Rise of Freny: jogue no navegador e entre no ranking.">
-  <title>Freny Arena · The Rise of Freny</title>
+  <meta name="description" content="Freny Arena 2D: jogue no navegador e entre no ranking.">
+  <title>Freny Arena 2D</title>
   <link rel="icon" href="TemplateData/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="TemplateData/icon-192.png">
   <!-- link previews (WhatsApp, Discord, Telegram...): without these the bare root URL showed Vercel's icon -->
   <link rel="canonical" href="https://freny-online.vercel.app/arena">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="The Rise of Freny">
-  <meta property="og:title" content="Freny Arena · The Rise of Freny">
+  <meta property="og:site_name" content="Freny Arena 2D">
+  <meta property="og:title" content="Freny Arena 2D">
   <meta property="og:description" content="Jogue no navegador: entre na arena com o Freny, sobreviva à horda e entre no ranking.">
   <meta property="og:url" content="https://freny-online.vercel.app/arena">
   <meta property="og:image" content="https://freny-online.vercel.app/TemplateData/icon-512.png">
@@ -38,7 +38,7 @@
   <meta property="og:image:alt" content="Elmo do Freny">
   <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Freny Arena · The Rise of Freny">
+  <meta name="twitter:title" content="Freny Arena 2D">
   <meta name="twitter:description" content="Jogue no navegador: entre na arena com o Freny, sobreviva à horda e entre no ranking.">
   <meta name="twitter:image" content="https://freny-online.vercel.app/TemplateData/icon-512.png">
   <!-- phones: installed from the browser menu ("Adicionar à tela inicial") it opens in full screen, landscape;
@@ -75,6 +75,7 @@
     .top nav a { color: var(--muted); text-decoration: none; font-size: 20px; padding: 10px 14px; border-radius: 4px; }
     .top nav a:hover { color: var(--text); }
     .top nav a.active { color: var(--pink); }
+    nav .outro { border-left: 1px solid var(--line); border-radius: 0 !important; padding-left: 16px !important; } /* the other game, on its own site */
 
     /* Jogar: the game in the middle of the screen, sized to fit its height. Wide screens put the
        intro on the left and the ranking on the right, the three centred together as one block;
@@ -343,7 +344,7 @@
     #escolha { text-align: center; }
     #escolha h1 { font-size: 40px; margin: 4px 0 0; }
     #escolha p { color: var(--muted); font-size: 18px; margin: 4px 0 20px; }
-    #escolha .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    #escolha .cards { max-width: 620px; margin: auto; }
     #escolha .cards a { display: block; color: var(--muted); text-decoration: none; font-size: 16px; line-height: 21px; background: var(--panel); border: 2px solid var(--line); border-radius: 6px; padding: 0 0 18px; overflow: hidden; }
     #escolha .cards a:hover, #escolha .cards a:focus-visible { border-color: var(--pink); }
     #escolha .cards img { display: block; width: 100%; height: auto; }
@@ -398,9 +399,8 @@
 </head>
 <body class="on-jogar">
   <header class="top">
-    <a href="./"><img class="logo" src="TemplateData/title.png" alt="The Rise of Freny"></a>
+    <a href="#jogar"><img class="logo" src="TemplateData/title.png" alt="Freny Arena 2D"></a>
     <nav>
-      <a href="./">The Rise of Freny</a>
       <a href="#sobre" data-page="sobre">Sobre</a>
       <a href="#jogar" data-page="jogar" class="active">Jogar</a>
       <a href="#conquistas" data-page="conquistas">Conquistas</a>
@@ -409,6 +409,7 @@
       <a href="#roadmap" data-page="roadmap">Roadmap</a>
       <a href="#devlog" data-page="devlog">Devlog</a>
       <a href="#feedback" data-page="feedback">Feedback</a>
+      <a class="outro" href="https://the-rise-of-freny.vercel.app/">The Rise of Freny</a>
     </nav>
   </header>
 
@@ -423,13 +424,12 @@
     <section class="game">
       <!-- which Arena: the 2D one only starts to download (28 MB) when it is picked -->
       <div id="escolha">
-        <h1>Freny Arena</h1>
-        <p>Escolha como quer entrar.</p>
+        <h1>Freny Arena 2D</h1>
+        <p>Clique para jogar aqui mesmo, no navegador.</p>
         <div class="cards">
-          <a href="https://freny-arena-3d.vercel.app/"><img src="capa/img/ciclope-m.webp" width="800" height="450" alt=""><b>Arena 3D</b><span>No computador, com teclado e mouse. O progresso fica no seu navegador.</span></a>
-          <a href="#jogar/2d"><img src="capa/img/arena2d.webp" width="800" height="450" alt=""><b>Arena 2D</b><span>No computador ou no celular. Tem conta, conquistas e o ranking desta página.</span></a>
+          <a href="#jogar/2d"><img src="capa/img/arena2d.webp?v=3" width="1280" height="720" alt=""><b>Jogar</b><span>No computador ou no celular. Tem conta, conquistas e o ranking desta página.</span></a>
         </div>
-        <p class="campanha">A campanha de vinte capítulos fica no jogo para Windows. <a href="./#baixar">Baixar The Rise of Freny</a></p>
+        <p class="campanha">Procurando o jogo 3D, com a campanha de vinte capítulos? É outro jogo: <a href="https://the-rise-of-freny.vercel.app/">The Rise of Freny</a></p>
       </div>
       <div id="unity-container">
         <canvas id="unity-canvas" tabindex="-1"></canvas>
@@ -442,7 +442,7 @@
         <div id="rotate"><strong>Gire o celular</strong>O Freny joga deitado: use o celular na horizontal.</div>
       </div>
       <div id="warning"></div>
-      <div class="controls"><a href="https://freny-arena-3d.vercel.app/" target="_blank" rel="noopener">Abrir a Arena 3D</a><button id="fullscreen" type="button">Tela cheia</button></div>
+      <div class="controls"><button id="fullscreen" type="button">Tela cheia</button></div>
     </section>
 
     <aside class="side ranking">
@@ -510,6 +510,7 @@
         <i class="spr golem"></i><i class="spr mago"></i>
       </div>
     </div>
+    <p class="outro-devlog">Este é o devlog do Freny Arena 2D. O do The Rise of Freny, o jogo 3D, fica <a href="https://the-rise-of-freny.vercel.app/devlog/pt">na página dele</a>.</p>
     <div id="devlog-list"><p>Carregando...</p></div>
   </section>
 
@@ -526,10 +527,9 @@
 
   <footer class="foot">
     <div class="in">
-      <a href="./"><img class="logo" src="TemplateData/title.png" alt="The Rise of Freny"></a>
+      <a href="#jogar"><img class="logo" src="TemplateData/title.png" alt="Freny Arena 2D"></a>
       <nav>
-        <a href="./">The Rise of Freny</a>
-        <a href="#sobre">Sobre</a>
+      <a href="#sobre">Sobre</a>
         <a href="#jogar">Jogar</a>
         <a href="#conquistas">Conquistas</a>
         <a href="#perfil">Perfil</a>
@@ -537,8 +537,9 @@
         <a href="#roadmap">Roadmap</a>
         <a href="#devlog">Devlog</a>
         <a href="#feedback">Feedback</a>
+        <a class="outro" href="https://the-rise-of-freny.vercel.app/">The Rise of Freny</a>
       </nav>
-      <span class="ver">The Rise of Freny · <b id="foot-ver">Alpha</b> · © 2026</span>
+      <span class="ver">Freny Arena 2D · <b id="foot-ver">Alpha</b> · © 2026</span>
     </div>
   </footer>
 

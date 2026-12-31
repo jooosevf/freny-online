@@ -4,7 +4,7 @@ const HORAS = ['amanhecer', 'dia', 'entardecer', 'noite', 'madrugada'], NOMES = 
 const vale = document.getElementById('vale'), relogio = document.getElementById('relogio'), nome = document.getElementById('hora-nome');
 addEventListener('load', async () => {
   const alta = matchMedia('(max-aspect-ratio: 1/1)'), noite = vale.querySelector('img');
-  const foto = (i, h) => { const f = s => `capa/img/vale-${h}${s}.webp`; i.sizes = '100vw'; i.srcset = alta.matches ? f('-p') : `${f('')} 1920w, ${f('-g')} 2560w`; i.src = f(alta.matches ? '-p' : ''); }; // the large one only where the screen has the pixels
+  const foto = (i, h) => { const f = s => `capa/img/vale-${h}${s}.webp?v=3`; i.sizes = '100vw'; i.srcset = alta.matches ? f('-p') : `${f('')} 1920w, ${f('-g')} 2560w`; i.src = f(alta.matches ? '-p' : ''); }; // the large one only where the screen has the pixels
   const fotos = HORAS.map(h => { const i = new Image(); i.alt = ''; foto(i, h); i.style.opacity = 0; return i; });
   await Promise.all(fotos.map(i => i.decode().catch(() => {})));
   vale.append(...fotos);
@@ -27,7 +27,7 @@ const visor = document.getElementById('visor'), grande = document.getElementById
 const grade = [...document.querySelectorAll('#grade .foto')]; let atual = 0;
 function abre(b) {
   atual = grade.indexOf(b); const so = atual < 0;
-  grande.src = `capa/img/${b.dataset.foto}.webp`; grande.alt = b.querySelector('img').alt; legenda.textContent = b.dataset.legenda || '';
+  grande.src = `capa/img/${b.dataset.foto}.webp?v=3`; grande.alt = b.querySelector('img').alt; legenda.textContent = b.dataset.legenda || '';
   for (const id of ['antes', 'depois']) document.getElementById(id).hidden = so;
   if (!visor.open) visor.showModal();
 }
