@@ -28,7 +28,7 @@
 <meta name="darkreader-lock">
 <link rel="icon" href="capa/icones/freny.ico">
 <link rel="preload" href="capa/fontes/GrenzeGotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="capa/site.css?v=3">
+<link rel="stylesheet" href="capa/site.css?v=4">
 </head>
 <body>
 <a class="pular" href="#baixar">Skip to the download</a>
@@ -189,10 +189,37 @@
         <p>Windows 10 (version 1809 or later) or 11, 64-bit.</p>
         <p><b>Windows will be suspicious.</b> The installer has no digital signature, so a blue screen may show up. Click <b>More info</b> and then <b>Run anyway</b>.</p>
       </section>
+      <section class="versao" id="mac">
+        <h3>Mac</h3>
+        <!-- mac:inicio (escrito por tools/instalador.mjs) -->
+        <a class="pedra" href="https://github.com/jooosevf/freny-online/releases/download/instalador-0.3.0/Instalar-The-Rise-of-Freny.dmg">Download for Mac</a>
+        <p class="dados">Version 0.3.0, 152 MB</p>
+        <!-- mac:fim -->
+        <p>A Mac with an Apple chip (M1 or later, or MacBook Neo) and macOS 13 or later. <b id="intel">It does not open on a Mac with an Intel chip.</b></p>
+        <p><b>The Mac will block it the first time</b>, because the game has no Apple signature. <a href="#abrir-no-mac">See how to open it.</a></p>
+      </section>
     </div>
-    <details class="soma"><summary>Check the file (SHA-256)</summary>
+    <details class="passos" id="abrir-no-mac">
+      <summary>Opening it on a Mac for the first time</summary>
+      <div>
+        <ol>
+          <li>Double-click the file you downloaded, <b>Instalar-The-Rise-of-Freny.dmg</b>.</li>
+          <li>In the window that opens, drag Freny to the <b>Applications</b> folder.</li>
+          <li>Open the <b>Applications</b> folder and double-click <b>The Rise of Freny</b>.</li>
+          <li>The Mac says the game was not opened. Click the <b>gray button</b>, <b>Done</b>. The blue one sends the game to the Trash.</li>
+          <li>Click the Apple logo in the top left corner, then <b>System Settings</b>.</li>
+          <li>Go to <b>Privacy &amp; Security</b> and scroll to the bottom.</li>
+          <li>Next to The Rise of Freny, click <b>Open Anyway</b>. If the button is not there, repeat step 3: it goes away after about an hour.</li>
+          <li>Confirm and type your Mac password. From then on, the game opens with a double click.</li>
+        </ol>
+        <figure><img src="capa/img/aviso-mac.webp" width="260" height="284" loading="lazy" alt="The Mac's warning: The Rise of Freny Not Opened. The blue button says Move to Trash and the gray one says Done."><figcaption>The warning in step 4</figcaption></figure>
+      </div>
+      <p>It plays better with a mouse or a gamepad. <b>Control + Command + F</b> switches between full screen and window. <b>Command + Q</b> saves and quits.</p>
+    </details>
+    <details class="soma"><summary>Check the files (SHA-256)</summary>
       <!-- somas:inicio (escrito por tools/instalador.mjs) -->
       <p>Windows <code>26eeca64caf7f18fc24f035cea87fdcc53a2cd3183b08b7f7ec40661f8800023</code></p>
+      <p>Mac <code>cdd1892f1f59460173966647a1076e4605f1fd56215ab62bb8dbb75ba52f247b</code></p>
       <!-- somas:fim -->
     </details>
   </div>
@@ -213,6 +240,6 @@
   <button class="pedra" id="depois" aria-label="Next picture">›</button>
   <button class="pedra" id="fechar">Close</button>
 </dialog>
-<script src="capa/site.js?v=3" defer></script>
+<script src="capa/site.js?v=4" defer></script>
 </body>
 </html>

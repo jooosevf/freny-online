@@ -39,11 +39,22 @@ document.getElementById('fechar').addEventListener('click', () => visor.close())
 visor.addEventListener('click', e => { if (e.target === visor || e.target.tagName === 'FIGURE') visor.close(); });
 visor.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') passa(-1); if (e.key === 'ArrowRight') passa(1); });
 
-// Download: on Windows the buttons are lit and say so.
-if (/Win/.test(navigator.platform)) {
-  document.querySelector('#windows .pedra').classList.add('acesa');
-  document.getElementById('baixe').textContent = EN ? 'Download for Windows' : 'Baixar para Windows';
-}
+// Download: the column of the system he is on comes first, lit, and the button of the cover names it.
+(() => {
+  const mac = /Mac/.test(navigator.platform) && navigator.maxTouchPoints < 2; // an iPad says it is a Mac
+  if (!mac && !/Win/.test(navigator.platform)) return;
+  const mine = document.getElementById(mac ? 'mac' : 'windows'), name = mac ? 'Mac' : 'Windows';
+  mine.classList.add('minha'); mine.querySelector('.pedra').classList.add('acesa');
+  document.getElementById('baixe').textContent = (EN ? 'Download for ' : 'Baixar para ') + name;
+  if (!mac) return;
+  document.getElementById('abrir-no-mac').open = true;
+  // only Chrome and Edge tell which chip it is
+  navigator.userAgentData?.getHighEntropyValues?.(['architecture']).then(u => {
+    if (u.architecture !== 'x86') return;
+    mine.classList.add('intel'); document.getElementById('intel').textContent = EN ? 'This Mac has an Intel chip, and the game does not open on it.' : 'Este Mac tem chip Intel, e nele o jogo não abre.';
+  }).catch(() => {});
+})();
+document.querySelector('a[href="#abrir-no-mac"]').addEventListener('click', () => { document.getElementById('abrir-no-mac').open = true; });
 
 // One trailer at a time.
 const videos = [...document.querySelectorAll('.videos video')];

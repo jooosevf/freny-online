@@ -35,5 +35,5 @@ O que já está pronto mas ainda não subiu fica numa entrada com `"proxima": tr
 
 ## Instalador do jogo
 
-Os botões da capa baixam o `.exe` das Releases deste repositório no GitHub. Para uma versão nova:
-`node tools/instalador.mjs <0.2.0> <arquivo.exe>` escreve versão, tamanho e sha256 do botão nas duas capas (inglês e português) e mostra o comando que envia os arquivos.
+Os botões da capa baixam o `.exe` e o `.dmg` das Releases deste repositório no GitHub. Para uma versão nova:
+`node tools/instalador.mjs <0.2.0> <arquivo.exe> <arquivo.dmg>` escreve versão, tamanho e sha256 dos botões nas duas capas (inglês e português) e mostra o comando que envia os arquivos.

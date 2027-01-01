@@ -28,7 +28,7 @@
 <meta name="darkreader-lock">
 <link rel="icon" href="capa/icones/freny.ico">
 <link rel="preload" href="capa/fontes/GrenzeGotisch.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="capa/site.css?v=3">
+<link rel="stylesheet" href="capa/site.css?v=4">
 </head>
 <body>
 <a class="pular" href="#baixar">Ir para o download</a>
@@ -189,10 +189,37 @@
         <p>Windows 10 (versão 1809 ou mais nova) ou 11, de 64 bits.</p>
         <p><b>O Windows vai desconfiar.</b> O instalador não tem assinatura digital, então pode aparecer uma tela azul. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p>
       </section>
+      <section class="versao" id="mac">
+        <h3>Mac</h3>
+        <!-- mac:inicio (escrito por tools/instalador.mjs) -->
+        <a class="pedra" href="https://github.com/jooosevf/freny-online/releases/download/instalador-0.3.0/Instalar-The-Rise-of-Freny.dmg">Baixar para Mac</a>
+        <p class="dados">Versão 0.3.0, 152 MB</p>
+        <!-- mac:fim -->
+        <p>Mac com chip Apple (M1 ou mais novo, ou MacBook Neo) e macOS 13 ou mais novo. <b id="intel">Em Mac com chip Intel ele não abre.</b></p>
+        <p><b>O Mac vai bloquear na primeira vez</b>, porque o jogo não tem a assinatura da Apple. <a href="#abrir-no-mac">Veja como abrir.</a></p>
+      </section>
     </div>
-    <details class="soma"><summary>Conferir o arquivo (SHA-256)</summary>
+    <details class="passos" id="abrir-no-mac">
+      <summary>Como abrir no Mac pela primeira vez</summary>
+      <div>
+        <ol>
+          <li>Dê dois cliques no arquivo baixado, <b>Instalar-The-Rise-of-Freny.dmg</b>.</li>
+          <li>Na janela que abrir, arraste o Freny para a pasta <b>Applications</b> (Aplicativos).</li>
+          <li>Abra a pasta <b>Aplicativos</b> e dê dois cliques em <b>The Rise of Freny</b>.</li>
+          <li>O Mac avisa que o jogo não foi aberto. Clique no <b>botão cinza</b> (<i lang="en">Done</i>). O azul manda o jogo para o Lixo.</li>
+          <li>Clique na maçã, no canto de cima à esquerda, e em <b>Ajustes do Sistema</b> (<i lang="en">System Settings</i>).</li>
+          <li>Entre em <b>Privacidade e Segurança</b> (<i lang="en">Privacy &amp; Security</i>) e role até o fim.</li>
+          <li>Ao lado de The Rise of Freny, clique em <b>Abrir Mesmo Assim</b> (<i lang="en">Open Anyway</i>). Se o botão não estiver lá, repita o passo 3: ele some depois de mais ou menos uma hora.</li>
+          <li>Confirme e digite a senha do Mac. Dali em diante, o jogo abre com dois cliques.</li>
+        </ol>
+        <figure><img src="capa/img/aviso-mac.webp" width="260" height="284" loading="lazy" alt="Aviso do Mac em inglês: The Rise of Freny Not Opened. O botão azul diz Move to Trash e o cinza diz Done."><figcaption>O aviso do passo 4</figcaption></figure>
+      </div>
+      <p>É melhor jogar com mouse ou controle. <b>Control + Command + F</b> troca entre tela cheia e janela. <b>Command + Q</b> sai e salva.</p>
+    </details>
+    <details class="soma"><summary>Conferir os arquivos (SHA-256)</summary>
       <!-- somas:inicio (escrito por tools/instalador.mjs) -->
       <p>Windows <code>26eeca64caf7f18fc24f035cea87fdcc53a2cd3183b08b7f7ec40661f8800023</code></p>
+      <p>Mac <code>cdd1892f1f59460173966647a1076e4605f1fd56215ab62bb8dbb75ba52f247b</code></p>
       <!-- somas:fim -->
     </details>
   </div>
@@ -213,6 +240,6 @@
   <button class="pedra" id="depois" aria-label="Próxima foto">›</button>
   <button class="pedra" id="fechar">Fechar</button>
 </dialog>
-<script src="capa/site.js?v=3" defer></script>
+<script src="capa/site.js?v=4" defer></script>
 </body>
 </html>
