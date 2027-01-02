@@ -2,6 +2,71 @@
   "_how": "Devlog of The Rise of Freny (the 3D game); the 2D game has its own, devlog.json. Newest first. Each text has pt (texto, titulo, nome, legenda) and en. modelos: still pictures of the models of the game, transparent, in capa/modelos. proxima: true hides an entry until its release.",
   "versoes": [
     {
+      "versao": "0.4.1",
+      "data": "2027-01-02",
+      "hora": "17:26",
+      "titulo": "O jogo se atualiza sozinho",
+      "en": "The game updates itself",
+      "mudancas": [
+        {
+          "texto": "O jogo instalado avisa quando há versão nova e se atualiza sozinho. Quem tem a 0.3.5 ou uma anterior baixa esta pelo site, uma última vez.",
+          "en": "The installed game tells you when there is a new version and updates itself. If you have 0.3.5 or older, download this one from the site, one last time."
+        },
+        {
+          "texto": "Para jogar online, no mundo de um amigo ou na Arena com amigos, é preciso ter a versão mais nova.",
+          "en": "To play online, in a friend's world or in the Arena with friends, you need the newest version."
+        },
+        {
+          "texto": "O menu separa a campanha online da offline. Para entrar no mundo de um amigo, digite o código dele, no jogo instalado, no navegador ou no celular.",
+          "en": "The menu now has an online and an offline campaign. To enter a friend's world, type their code, in the installed game, in the browser or on a phone."
+        },
+        {
+          "texto": "Dá para levar uma cópia do seu personagem da campanha offline para o mundo de um amigo, se ele deixar.",
+          "en": "You can bring a copy of your offline character to a friend's world, if they allow it."
+        },
+        {
+          "texto": "A Arena com amigos mostra as salas abertas. Quem cai no meio da partida pode voltar.",
+          "en": "The Arena with friends lists the open rooms. If you drop out of a match, you can come back to it."
+        },
+        {
+          "texto": "Na campanha, só armas abençoadas têm golpe especial. Abençoe a sua no Altar do Refúgio ou na bancada de um acampamento, do aço em diante.",
+          "en": "In the campaign, only blessed weapons have a special attack. Bless yours at the Refuge's Altar or at a camp workbench, from steel up."
+        },
+        {
+          "texto": "O que você compra na Arena também vale na campanha, aos poucos, e os chefes dão pontos para os Caminhos.",
+          "en": "What you buy in the Arena also counts in the campaign, little by little, and chiefs give points for the Paths."
+        },
+        {
+          "texto": "Até o capítulo 8, inimigos e chefes têm menos vida.",
+          "en": "Up to chapter 8, enemies and chiefs have less health."
+        },
+        {
+          "texto": "Na fogueira o Freny senta e descansa: passam três horas, e ele levanta de vida cheia e com o jogo salvo.",
+          "en": "Freny now sits down to rest at the fire: three hours go by, and he gets up with full health and the game saved."
+        },
+        {
+          "texto": "A granada tem tecla própria, o G. A rede da Arena e a mula ficaram no N.",
+          "en": "The grenade has its own key, G. The Arena's net and the mule moved to N."
+        },
+        {
+          "texto": "Roupas e armas que caem dos inimigos são mais raras, e só deixa moeda quem teria bolso.",
+          "en": "Clothes and weapons dropped by enemies are rarer, and only those who would have a pocket leave coins."
+        },
+        {
+          "texto": "Nas ladeiras, pessoas, árvores e casas não aparecem mais esticadas.",
+          "en": "On slopes, people, trees and houses no longer look stretched."
+        },
+        {
+          "texto": "Quem entra no mundo de um amigo pelo código não cai mais da ligação no começo da história nem nas lutas de chefe.",
+          "en": "If you enter a friend's world with their code, you no longer lose the connection at the start of the story or in chief fights."
+        },
+        {
+          "texto": "A imagem não fica mais serrilhada em computador bom: a qualidade automática baixava demais.",
+          "en": "The picture no longer looks jagged on a good computer: automatic quality was going down too far."
+        }
+      ]
+    },
+    {
       "versao": "0.3.5",
       "data": "2027-01-02",
       "hora": "11:06",
