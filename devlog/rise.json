@@ -2,6 +2,54 @@
   "_how": "Devlog of The Rise of Freny (the 3D game); the 2D game has its own, devlog.json. Newest first. Each text has pt (texto, titulo, nome, legenda) and en. modelos: still pictures of the models of the game, transparent, in capa/modelos. proxima: true hides an entry until its release.",
   "versoes": [
     {
+      "versao": "0.3.5",
+      "data": "2027-01-02",
+      "hora": "11:06",
+      "titulo": "A Arena com amigos, e um mundo para dividir",
+      "en": "The Arena with friends, and a world to share",
+      "modelos": [
+        {
+          "img": "capa/modelos/ciclope.webp",
+          "nome": "O Ciclope",
+          "en": "The Cyclops"
+        }
+      ],
+      "mudancas": [
+        {
+          "texto": "Arena com amigos: crie uma sala, mande o link e lutem juntos, até quatro, ou façam um duelo. Funciona no navegador e no jogo instalado, e todos precisam ter a mesma versão.",
+          "en": "The Arena with friends: open a room, send the link and fight side by side, up to four of you, or settle it in a duel. It works in the browser and in the installed game, and everyone needs the same version."
+        },
+        {
+          "texto": "No mundo de um amigo agora há missões, ofícios, mula, aliados e chefes, do capítulo 1 ao 4. O Ciclope é o primeiro chefe para enfrentar em grupo.",
+          "en": "A friend's world now has quests, trades, the mule, hired allies and chiefs, from chapter 1 to 4. The Cyclops is the first chief to face as a group."
+        },
+        {
+          "texto": "A campanha inteira também abre no navegador. O progresso fica naquele aparelho.",
+          "en": "The whole campaign also opens in the browser. Progress stays on that device."
+        },
+        {
+          "texto": "Ao abrir no navegador, uma barra mostra quanto falta baixar.",
+          "en": "When the game opens in the browser, a bar shows how much is left to download."
+        },
+        {
+          "texto": "Há instalador para Mac com chip Apple.",
+          "en": "There is an installer for Macs with an Apple chip."
+        },
+        {
+          "texto": "O jogo pergunta o idioma na primeira vez que abre.",
+          "en": "The game asks for your language the first time it opens."
+        },
+        {
+          "texto": "A roupa e as armas do Freny não atravessam mais o corpo dele.",
+          "en": "Freny's clothes and weapons no longer pass through his body."
+        },
+        {
+          "texto": "Pular gasta fôlego: a barra cheia dá cinco pulos.",
+          "en": "Jumping costs stamina: a full bar is good for five jumps."
+        }
+      ]
+    },
+    {
       "versao": "0.3.0",
       "data": "2026-12-30",
       "hora": "21:49",
